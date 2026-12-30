@@ -1,0 +1,2028 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Saleh — Visual & Brand Designer | Portfolio 2026</title>
+  <!-- Google Fonts: Montserrat, Instrument Serif, IBM Plex Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#EFE5C3',
+            paper: '#F6EFD8',
+            navy: '#221E52',
+            terracotta: '#C84B31',
+            slateNavy: '#4A486B',
+            inkDark: '#121318',
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+            serif: ['Instrument Serif', 'serif'],
+            mono: ['IBM Plex Mono', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --cream: #EFE5C3;
+      --paper: #F6EFD8;
+      --navy: #221E52;
+      --terracotta: #C84B31;
+      --slate-navy: #4A486B;
+      --rule: rgba(34, 30, 82, 0.18);
+    }
+    html, body {
+      background-color: var(--cream);
+      color: var(--navy);
+      font-family: 'Montserrat', sans-serif;
+      overflow-x: hidden;
+    }
+    .hairline-b { border-bottom: 1px solid var(--rule); }
+    .hairline-t { border-top: 1px solid var(--rule); }
+    .hairline-r { border-right: 1px solid var(--rule); }
+    .hairline-l { border-left: 1px solid var(--rule); }
+    .hairline-all { border: 1px solid var(--rule); }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: #EFE5C3; }
+    ::-webkit-scrollbar-thumb { background: rgba(34,30,82,0.3); }
+    ::-webkit-scrollbar-thumb:hover { background: #C84B31; }
+
+    /* Technical grid for hero flatlay */
+    .dark-tech-grid {
+      background-color: #121318;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.06) 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+
+    /* Upload Mode overlay */
+    .upload-overlay {
+      display: none;
+    }
+    body.upload-mode-active .upload-overlay {
+      display: flex;
+    }
+
+    /* Toast animation */
+    @keyframes toastIn {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .toast-anim { animation: toastIn 0.22s ease-out; }
+
+    /* Modal fade */
+    @keyframes modalFade {
+      from { opacity: 0; transform: scale(0.985); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .modal-panel { animation: modalFade 0.2s ease-out; }
+
+    /* Ticket perforated edge for Arcade Brew */
+    .ticket-zigzag {
+      position: relative;
+      background: #FCF9F0;
+    }
+    .ticket-zigzag::before,
+    .ticket-zigzag::after {
+      content: "";
+      display: block;
+      height: 10px;
+      width: 100%;
+      background-image: radial-gradient(circle at 8px 0, transparent 6px, #FCF9F0 6.5px);
+      background-size: 16px 10px;
+    }
+    .ticket-zigzag::after {
+      transform: rotate(180deg);
+    }
+
+    /* Print styles for CV Modal */
+    @media print {
+      body * { visibility: hidden !important; }
+      #cvPrintArea, #cvPrintArea * { visibility: visible !important; }
+      #cvPrintArea {
+        position: fixed !important;
+        left: 0 !important;
+        top: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        box-shadow: none !important;
+        border: none !important;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-cream text-navy antialiased selection:bg-terracotta selection:text-cream">
+
+  <!-- Top 5px Terracotta Accent Bar -->
+  <div class="fixed top-0 left-0 right-0 h-[5px] bg-terracotta z-50"></div>
+
+  <!-- Sticky Frosted Navigation Bar -->
+  <header class="sticky top-[5px] z-40 bg-cream/90 backdrop-blur-md hairline-b">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 h-16 flex items-center justify-between gap-4">
+      <!-- Left Brand Monogram -->
+      <a href="#top" class="flex items-center gap-3 shrink-0 group">
+        <svg class="w-9 h-9 shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="MS Monogram">
+          <rect width="40" height="40" fill="#221E52"/>
+          <rect x="3" y="3" width="34" height="34" stroke="#EFE5C3" stroke-opacity="0.3" stroke-width="1"/>
+          <path d="M9 29V11L15 21L21 11V29" stroke="#EFE5C3" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M31 15C31 12.8 29.2 11.5 26.8 11.5C24.4 11.5 22.8 12.8 22.8 14.8C22.8 16.9 24.4 17.8 26.8 18.6C29.4 19.4 31.2 20.5 31.2 23.2C31.2 26 29.1 28.2 26.2 28.2C23.5 28.2 22 26.8 21.8 24.6" stroke="#C84B31" stroke-width="2.6" stroke-linecap="square"/>
+        </svg>
+        <div class="leading-tight">
+          <div class="text-xs sm:text-[13px] font-extrabold tracking-[0.14em] text-navy group-hover:text-terracotta transition-colors">MOHAMED SALEH</div>
+          <div class="font-mono text-[10px] tracking-[0.12em] text-slateNavy">PORTFOLIO · 2026</div>
+        </div>
+      </a>
+
+      <!-- Center Nav Links -->
+      <nav class="hidden md:flex items-center gap-7 text-[11px] font-bold uppercase tracking-[0.16em] text-navy">
+        <a href="#work" class="hover:text-terracotta transition-colors">Work</a>
+        <a href="#work" onclick="setViewMode('table')" class="hover:text-terracotta transition-colors">Contents</a>
+        <a href="#about" class="hover:text-terracotta transition-colors">About</a>
+        <a href="#contact" class="hover:text-terracotta transition-colors">Contact</a>
+      </nav>
+
+      <!-- Right Utility Actions -->
+      <div class="flex items-center gap-2">
+        <button id="uploadToggleBtn" type="button" onclick="toggleUploadMode()"
+          class="font-mono text-[10px] sm:text-[11px] font-medium px-2.5 sm:px-3 py-2 hairline-all bg-paper hover:bg-navy hover:text-cream transition-colors flex items-center gap-1.5"
+          title="Toggle live PDF PNG/JPG visual replacement mode">
+          <span id="uploadDot" class="w-2 h-2 rounded-full bg-slateNavy/40"></span>
+          <span class="hidden sm:inline">Upload PDF Visuals</span>
+          <span class="sm:hidden">Upload</span>
+        </button>
+        <button type="button" onclick="openModal('cvModal')"
+          class="font-mono text-[10px] sm:text-[11px] font-semibold px-2.5 sm:px-3 py-2 hairline-all bg-navy text-cream hover:bg-terracotta transition-colors">
+          CV
+        </button>
+        <button type="button" onclick="openModal('protoModal')"
+          class="font-mono text-[10px] sm:text-[11px] font-medium px-2.5 sm:px-3 py-2 border border-terracotta text-terracotta hover:bg-terracotta hover:text-cream transition-colors hidden lg:inline-flex">
+          Prototype Map
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Upload Mode Banner (visible only when active) -->
+  <div id="uploadModeBanner" class="hidden bg-navy text-cream hairline-b">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <div class="flex items-center gap-2 font-mono text-[11px]">
+        <span class="w-2 h-2 rounded-full bg-terracotta animate-pulse"></span>
+        <span>LIVE SWAP MODE ACTIVE — Click or drag-and-drop PNG/JPG screenshots exported from your PDF onto any project card or modal plate.</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <button onclick="resetAllUploads()" class="font-mono text-[11px] underline text-cream/80 hover:text-terracotta">Reset All</button>
+        <button onclick="toggleUploadMode()" class="font-mono text-[11px] px-2 py-0.5 border border-cream/30 hover:bg-terracotta hover:border-terracotta">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- SECTION 1: HERO (Split Editorial Cover + Dark Flatlay Cover Visual) -->
+    <section class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-8 sm:py-12 lg:py-16 hairline-b">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+        <!-- Left Column: Editorial Cover -->
+        <div class="lg:col-span-6 flex flex-col justify-between py-2 sm:py-4">
+          <div>
+            <div class="font-mono text-[11px] tracking-[0.18em] uppercase text-terracotta font-semibold mb-5">
+              BAHRAIN POLYTECHNIC · SELECTED WORKS 2026
+            </div>
+            <h1 class="text-[clamp(2.5rem,5.2vw,4.6rem)] font-black uppercase tracking-[-0.03em] leading-[0.95] text-navy">
+              VISUAL &amp;<br/>BRAND<br/>DESIGNER
+            </h1>
+            <div class="w-20 h-[2px] bg-terracotta my-6"></div>
+            <p class="text-sm sm:text-base text-slateNavy max-w-lg leading-relaxed font-medium">
+              Shaping cultural ideas into clear, tactile visual systems — from brand guidelines and structural packaging to retro typeface specimens and illustrated books.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 mt-8">
+              <a href="#work" onclick="setViewMode('grid')"
+                class="px-5 py-3 bg-navy text-cream text-xs font-bold uppercase tracking-[0.14em] hover:bg-terracotta transition-colors">
+                Explore Selected Works
+              </a>
+              <a href="#work" onclick="setViewMode('table')"
+                class="px-5 py-3 bg-paper hairline-all text-navy text-xs font-bold uppercase tracking-[0.14em] hover:border-navy transition-colors">
+                View Table of Contents
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Contact Metadata Row -->
+          <div class="mt-10 pt-5 hairline-t grid grid-cols-1 sm:grid-cols-3 gap-4 font-mono text-[11px]">
+            <div>
+              <div class="text-slateNavy/70 text-[10px] uppercase tracking-[0.12em]">Email</div>
+              <button onclick="copyText('mstar0296@gmail.com', 'Copied mstar0296@gmail.com')" class="text-navy font-semibold hover:text-terracotta transition-colors">
+                mstar0296@gmail.com
+              </button>
+            </div>
+            <div>
+              <div class="text-slateNavy/70 text-[10px] uppercase tracking-[0.12em]">Student ID</div>
+              <div class="text-navy font-semibold">202301080 · Class of 2026</div>
+            </div>
+            <div>
+              <div class="text-slateNavy/70 text-[10px] uppercase tracking-[0.12em]">Behance</div>
+              <a href="https://www.behance.net/mohmmed-_-772x" target="_blank" rel="noopener" class="text-navy font-semibold hover:text-terracotta transition-colors">
+                /mohmmed-_-772x ↗
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Dark-Grid Flatlay Portfolio Cover Visual -->
+        <div class="lg:col-span-6">
+          <div class="dark-tech-grid w-full h-full min-h-[380px] sm:min-h-[460px] p-4 sm:p-6 border border-navy relative overflow-hidden flex flex-col justify-between">
+            <!-- Top Corner Metadata -->
+            <div class="flex items-center justify-between font-mono text-[10px] tracking-[0.14em] text-cream/70 z-10">
+              <span>PORTFOLIO 2026 / MOHAMED SALEH</span>
+              <span class="text-terracotta">FIG. 00 — COVER</span>
+            </div>
+
+            <!-- Flatlay Inline SVG Artwork -->
+            <svg viewBox="0 0 600 420" class="w-full h-auto my-2" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Dark grid flatlay illustration with Game Boy, KO.II sampler, Pantone Field Notes, keyboard and ruler">
+              <!-- Subtle accent crosshair marks -->
+              <g stroke="#EFE5C3" stroke-opacity="0.22" stroke-width="1">
+                <line x1="20" y1="20" x2="36" y2="20"/><line x1="28" y1="12" x2="28" y2="28"/>
+                <line x1="564" y1="20" x2="580" y2="20"/><line x1="572" y1="12" x2="572" y2="28"/>
+                <line x1="20" y1="400" x2="36" y2="400"/><line x1="28" y1="392" x2="28" y2="408"/>
+                <line x1="564" y1="400" x2="580" y2="400"/><line x1="572" y1="392" x2="572" y2="408"/>
+              </g>
+
+              <!-- 1. Game Boy Handheld (Left) -->
+              <g transform="translate(28, 30)">
+                <rect x="0" y="0" width="142" height="236" rx="10" fill="#D8D4C8" stroke="#1E1E24" stroke-width="2"/>
+                <path d="M132 236 C138 236 142 230 142 222 L142 210 L118 236 Z" fill="#C4BFB2"/>
+                <line x1="12" y1="14" x2="130" y2="14" stroke="#B5B0A3" stroke-width="1.5"/>
+                <rect x="14" y="24" width="114" height="92" rx="5" fill="#52555E"/>
+                <rect x="28" y="34" width="86" height="68" fill="#8B9B54"/>
+                <rect x="34" y="40" width="74" height="56" fill="#9BAD62"/>
+                <circle cx="21" cy="58" r="2.5" fill="#C84B31"/>
+                <text x="71" y="72" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" font-weight="600" fill="#2A3418">GAME BOY</text>
+                <text x="71" y="130" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="7" font-weight="800" fill="#221E52" letter-spacing="1.2">NINTENDO</text>
+                <!-- D-Pad -->
+                <path d="M36 150 H48 V162 H60 V174 H48 V186 H36 V174 H24 V162 H36 Z" fill="#26262E"/>
+                <circle cx="42" cy="168" r="4.5" fill="#1A1A20"/>
+                <!-- A / B Buttons -->
+                <circle cx="114" cy="158" r="9.5" fill="#9B2C4A"/>
+                <circle cx="90" cy="172" r="9.5" fill="#9B2C4A"/>
+                <text x="114" y="176" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#4A486B">A</text>
+                <text x="90" y="190" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#4A486B">B</text>
+                <!-- Start / Select -->
+                <rect x="46" y="200" width="18" height="5" rx="2.5" transform="rotate(-22 46 200)" fill="#5F5D66"/>
+                <rect x="72" y="200" width="18" height="5" rx="2.5" transform="rotate(-22 72 200)" fill="#5F5D66"/>
+                <!-- Speaker vents -->
+                <g stroke="#8E897E" stroke-width="2" stroke-linecap="round">
+                  <line x1="100" y1="204" x2="112" y2="218"/>
+                  <line x1="108" y1="198" x2="120" y2="212"/>
+                  <line x1="116" y1="192" x2="128" y2="206"/>
+                </g>
+              </g>
+
+              <!-- 2. KO.II Sampler Composer Unit (Center-Top) -->
+              <g transform="translate(198, 22)">
+                <rect x="0" y="0" width="230" height="248" rx="4" fill="#CFCBC2" stroke="#1E1E24" stroke-width="2"/>
+                <rect x="12" y="12" width="206" height="60" rx="2" fill="#17171B"/>
+                <!-- Display bars -->
+                <text x="24" y="34" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="#EFE5C3">KO.II</text>
+                <text x="24" y="48" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#8C8994">EP-133 SAMPLER COMPOSER</text>
+                <text x="206" y="36" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="13" fill="#C84B31">120.0</text>
+                <rect x="122" y="46" width="84" height="10" fill="#2A2A32"/>
+                <rect x="122" y="46" width="54" height="10" fill="#FED23E"/>
+                <!-- Knobs -->
+                <circle cx="34" cy="96" r="13" fill="#C84B31"/>
+                <line x1="34" y1="96" x2="34" y2="85" stroke="#EFE5C3" stroke-width="2"/>
+                <circle cx="72" cy="96" r="13" fill="#26262E"/>
+                <line x1="72" y1="96" x2="80" y2="90" stroke="#EFE5C3" stroke-width="2"/>
+                <rect x="108" y="84" width="110" height="24" fill="#232329"/>
+                <line x1="120" y1="96" x2="206" y2="96" stroke="#C84B31" stroke-width="2"/>
+                <rect x="164" y="87" width="12" height="18" fill="#EFE5C3"/>
+                <!-- Pads 4x3 -->
+                <g transform="translate(18, 122)">
+                  <rect x="0" y="0" width="38" height="32" rx="2" fill="#2B2B33"/><text x="6" y="12" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">7</text>
+                  <rect x="46" y="0" width="38" height="32" rx="2" fill="#2B2B33"/><text x="52" y="12" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">8</text>
+                  <rect x="92" y="0" width="38" height="32" rx="2" fill="#2B2B33"/><text x="98" y="12" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">9</text>
+                  <rect x="138" y="0" width="54" height="32" rx="2" fill="#C84B31"/><text x="165" y="20" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">REC</text>
+
+                  <rect x="0" y="40" width="38" height="32" rx="2" fill="#2B2B33"/><text x="6" y="52" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">4</text>
+                  <rect x="46" y="40" width="38" height="32" rx="2" fill="#2B2B33"/><text x="52" y="52" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">5</text>
+                  <rect x="92" y="40" width="38" height="32" rx="2" fill="#2B2B33"/><text x="98" y="52" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">6</text>
+                  <rect x="138" y="40" width="54" height="32" rx="2" fill="#3D3D47"/><text x="165" y="60" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">PLAY</text>
+
+                  <rect x="0" y="80" width="38" height="32" rx="2" fill="#2B2B33"/><text x="6" y="92" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">1</text>
+                  <rect x="46" y="80" width="38" height="32" rx="2" fill="#2B2B33"/><text x="52" y="92" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">2</text>
+                  <rect x="92" y="80" width="38" height="32" rx="2" fill="#2B2B33"/><text x="98" y="92" font-family="IBM Plex Mono, monospace" font-size="7" fill="#EFE5C3">3</text>
+                  <rect x="138" y="80" width="54" height="32" rx="2" fill="#EFE5C3"/><text x="165" y="100" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="7" fill="#221E52">ENTER</text>
+                </g>
+              </g>
+
+              <!-- 3. Pantone Color Chips (Top Right) -->
+              <g transform="translate(454, 24)">
+                <rect x="0" y="0" width="118" height="58" rx="2" fill="#C84B31"/>
+                <rect x="0" y="40" width="118" height="18" fill="#EFE5C3"/>
+                <text x="6" y="52" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600" fill="#221E52">PANTONE #C84B31</text>
+
+                <rect x="0" y="68" width="118" height="58" rx="2" fill="#221E52"/>
+                <rect x="0" y="108" width="118" height="18" fill="#EFE5C3"/>
+                <text x="6" y="120" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600" fill="#221E52">PANTONE #221E52</text>
+
+                <rect x="0" y="136" width="118" height="58" rx="2" fill="#FED23E"/>
+                <rect x="0" y="176" width="118" height="18" fill="#EFE5C3"/>
+                <text x="6" y="188" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600" fill="#221E52">PANTONE #FED23E</text>
+              </g>
+
+              <!-- 4. Field Notes Notebook (Bottom Right) -->
+              <g transform="translate(432, 236) rotate(3)">
+                <rect x="0" y="0" width="136" height="158" rx="3" fill="#B27A4B" stroke="#1E1E24" stroke-width="2"/>
+                <rect x="10" y="16" width="116" height="126" fill="#C28B5B" stroke="#6C4321" stroke-width="0.8"/>
+                <text x="20" y="44" font-family="Montserrat, sans-serif" font-size="14" font-weight="900" fill="#1E1A16" letter-spacing="1">FIELD</text>
+                <text x="20" y="60" font-family="Montserrat, sans-serif" font-size="14" font-weight="900" fill="#1E1A16" letter-spacing="1">NOTES</text>
+                <line x1="20" y1="72" x2="110" y2="72" stroke="#1E1A16" stroke-width="1"/>
+                <text x="20" y="88" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#1E1A16">48-PAGE MEMO BOOK</text>
+                <text x="20" y="100" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#1E1A16">GRAPH GRID · 90 GSM</text>
+                <text x="20" y="128" font-family="IBM Plex Mono, monospace" font-size="6.5" fill="#EFE5C3">BAHRAIN / 2026</text>
+              </g>
+
+              <!-- 5. Vintage Mechanical Keyboard Fragment (Bottom Left) -->
+              <g transform="translate(26, 294)">
+                <rect x="0" y="0" width="382" height="98" rx="4" fill="#2A2B32" stroke="#454752" stroke-width="1.5"/>
+                <!-- Row 1 -->
+                <g transform="translate(10, 10)" font-family="IBM Plex Mono, monospace" font-size="7" fill="#221E52">
+                  <rect x="0" y="0" width="30" height="22" rx="2" fill="#C84B31"/><text x="15" y="14" text-anchor="middle" fill="#EFE5C3">ESC</text>
+                  <rect x="35" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="48" y="14" text-anchor="middle">Q</text>
+                  <rect x="66" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="79" y="14" text-anchor="middle">W</text>
+                  <rect x="97" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="110" y="14" text-anchor="middle">E</text>
+                  <rect x="128" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="141" y="14" text-anchor="middle">R</text>
+                  <rect x="159" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="172" y="14" text-anchor="middle">T</text>
+                  <rect x="190" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="203" y="14" text-anchor="middle">Y</text>
+                  <rect x="221" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="234" y="14" text-anchor="middle">U</text>
+                  <rect x="252" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="265" y="14" text-anchor="middle">I</text>
+                  <rect x="283" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="296" y="14" text-anchor="middle">O</text>
+                  <rect x="314" y="0" width="48" height="22" rx="2" fill="#FED23E"/><text x="338" y="14" text-anchor="middle">DEL</text>
+                </g>
+                <!-- Row 2 -->
+                <g transform="translate(10, 38)" font-family="IBM Plex Mono, monospace" font-size="7" fill="#221E52">
+                  <rect x="0" y="0" width="40" height="22" rx="2" fill="#D5D0C3"/><text x="20" y="14" text-anchor="middle">TAB</text>
+                  <rect x="45" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="58" y="14" text-anchor="middle">A</text>
+                  <rect x="76" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="89" y="14" text-anchor="middle">S</text>
+                  <rect x="107" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="120" y="14" text-anchor="middle">D</text>
+                  <rect x="138" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="151" y="14" text-anchor="middle">F</text>
+                  <rect x="169" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="182" y="14" text-anchor="middle">G</text>
+                  <rect x="200" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="213" y="14" text-anchor="middle">H</text>
+                  <rect x="231" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="244" y="14" text-anchor="middle">J</text>
+                  <rect x="262" y="0" width="26" height="22" rx="2" fill="#E6E1D3"/><text x="275" y="14" text-anchor="middle">K</text>
+                  <rect x="293" y="0" width="69" height="22" rx="2" fill="#221E52"/><text x="327" y="14" text-anchor="middle" fill="#EFE5C3">RETURN</text>
+                </g>
+                <!-- Row 3 -->
+                <g transform="translate(10, 66)">
+                  <rect x="0" y="0" width="54" height="22" rx="2" fill="#D5D0C3"/>
+                  <rect x="59" y="0" width="218" height="22" rx="2" fill="#E6E1D3"/>
+                  <rect x="282" y="0" width="38" height="22" rx="2" fill="#D5D0C3"/>
+                  <rect x="325" y="0" width="37" height="22" rx="2" fill="#C84B31"/>
+                </g>
+              </g>
+            </svg>
+
+            <!-- Bottom Ruler Graphic -->
+            <div class="border-t border-cream/20 pt-2 flex items-center justify-between font-mono text-[10px] text-cream/60">
+              <span>01 — 08 PROJECTS</span>
+              <span>CM · 1 : 1 · VECTOR REPRODUCTION</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: SELECTED WORKS (Dual View: Visual Index Grid + Contents Table) -->
+    <section id="work" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-12 lg:py-16 hairline-b">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-8 hairline-b">
+        <div>
+          <div class="font-mono text-[11px] tracking-[0.18em] uppercase text-terracotta font-semibold mb-2">
+            INDEX · PAGES 07–69
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-[-0.02em] text-navy">
+            Selected Works
+          </h2>
+        </div>
+
+        <!-- View Mode Toggle -->
+        <div class="inline-flex hairline-all bg-paper self-start">
+          <button id="viewGridBtn" type="button" onclick="setViewMode('grid')"
+            class="px-4 py-2 text-[11px] font-mono font-semibold uppercase tracking-[0.1em] bg-navy text-cream transition-colors">
+            Visual Index
+          </button>
+          <button id="viewTableBtn" type="button" onclick="setViewMode('table')"
+            class="px-4 py-2 text-[11px] font-mono font-semibold uppercase tracking-[0.1em] text-navy hover:bg-cream transition-colors">
+            Contents Table
+          </button>
+        </div>
+      </div>
+
+      <!-- Filter Bar -->
+      <div class="flex flex-wrap items-center gap-2 py-6" id="filterBar">
+        <button data-filter="All" onclick="setFilter('All')" class="filter-btn px-3.5 py-1.5 text-[11px] font-mono font-semibold uppercase tracking-[0.08em] hairline-all bg-navy text-cream">All (08)</button>
+        <button data-filter="Branding" onclick="setFilter('Branding')" class="filter-btn px-3.5 py-1.5 text-[11px] font-mono font-medium uppercase tracking-[0.08em] hairline-all bg-paper text-navy hover:border-navy">Branding</button>
+        <button data-filter="Packaging" onclick="setFilter('Packaging')" class="filter-btn px-3.5 py-1.5 text-[11px] font-mono font-medium uppercase tracking-[0.08em] hairline-all bg-paper text-navy hover:border-navy">Packaging</button>
+        <button data-filter="Editorial" onclick="setFilter('Editorial')" class="filter-btn px-3.5 py-1.5 text-[11px] font-mono font-medium uppercase tracking-[0.08em] hairline-all bg-paper text-navy hover:border-navy">Editorial</button>
+        <button data-filter="Type & Illustration" onclick="setFilter('Type & Illustration')" class="filter-btn px-3.5 py-1.5 text-[11px] font-mono font-medium uppercase tracking-[0.08em] hairline-all bg-paper text-navy hover:border-navy">Type &amp; Illustration</button>
+        <button data-filter="Campaign" onclick="setFilter('Campaign')" class="filter-btn px-3.5 py-1.5 text-[11px] font-mono font-medium uppercase tracking-[0.08em] hairline-all bg-paper text-navy hover:border-navy">Campaign</button>
+      </div>
+
+      <!-- Visual Index Grid Container -->
+      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Contents Table Container -->
+      <div id="projectsTableWrap" class="hidden overflow-x-auto bg-paper hairline-all">
+        <table class="w-full text-left border-collapse min-w-[640px]">
+          <thead>
+            <tr class="hairline-b font-mono text-[10px] uppercase tracking-[0.14em] text-slateNavy">
+              <th class="py-3.5 px-5 w-20">No.</th>
+              <th class="py-3.5 px-5">Project Title</th>
+              <th class="py-3.5 px-5">Discipline</th>
+              <th class="py-3.5 px-5 text-right w-32">Pages</th>
+            </tr>
+          </thead>
+          <tbody id="projectsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ABOUT & CAPABILITIES -->
+    <section id="about" class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 py-14 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+        <!-- Left: Bio -->
+        <div class="lg:col-span-7">
+          <div class="font-mono text-[11px] tracking-[0.18em] uppercase text-terracotta font-semibold mb-3">
+            00 · ABOUT ME &amp; PROFILE
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black uppercase tracking-[-0.02em] text-navy mb-6">
+            Grid, Story &amp;<br/>
+            <span class="font-serif italic font-normal lowercase text-[2.8rem] sm:text-[3.4rem] leading-none text-terracotta">Thoughtful print finish.</span>
+          </h2>
+          <p class="text-[15px] sm:text-base text-slateNavy leading-[1.85] font-medium bg-paper p-6 sm:p-8 hairline-all">
+            I'm a graphic designer from Bahrain, studying at Bahrain Polytechnic, and I enjoy shaping cultural ideas into visual systems that are clear and easy to remember. My work includes a brand identity for Bahrain Design Week, an illustrated picture book, bold chocolate packaging, an annual report, and a retro typeface specimen. Every project begins with a grid and a story, then picks up a playful touch and a thoughtful print finish. I want a design role where I can keep growing, build brands rooted in heritage, and create work people feel like touching.
+          </p>
+        </div>
+
+        <!-- Right: Education, Skills, Software -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-8">
+          <div class="pb-6 hairline-b">
+            <div class="font-mono text-[10px] tracking-[0.16em] uppercase text-terracotta font-semibold mb-2">Education</div>
+            <div class="text-lg font-extrabold text-navy">Bahrain Polytechnic</div>
+            <div class="text-sm text-slateNavy font-medium mt-0.5">Bachelor of Visual Design · Year 4</div>
+            <div class="font-mono text-[11px] text-slateNavy/80 mt-1">Student ID: 202301080 · Manama, Bahrain · 2026</div>
+          </div>
+
+          <div class="pb-6 hairline-b">
+            <div class="font-mono text-[10px] tracking-[0.16em] uppercase text-terracotta font-semibold mb-3">Core Disciplines</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-2 gap-x-4 text-xs font-semibold text-navy">
+              <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-terracotta"></span>Brand Identity &amp; Guidelines</div>
+              <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-terracotta"></span>Structural Packaging &amp; Dielines</div>
+              <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-terracotta"></span>Editorial &amp; Grid Layout</div>
+              <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-terracotta"></span>Typography &amp; Type Design</div>
+              <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-terracotta"></span>Illustration &amp; Storyboarding</div>
+              <div class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-terracotta"></span>Campaign Art Direction</div>
+            </div>
+          </div>
+
+          <div>
+            <div class="font-mono text-[10px] tracking-[0.16em] uppercase text-terracotta font-semibold mb-3">Tools &amp; Software</div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 bg-paper hairline-all font-mono text-[11px] font-medium text-navy">Adobe Illustrator</span>
+              <span class="px-3 py-1.5 bg-paper hairline-all font-mono text-[11px] font-medium text-navy">Adobe Photoshop</span>
+              <span class="px-3 py-1.5 bg-paper hairline-all font-mono text-[11px] font-medium text-navy">Adobe InDesign</span>
+              <span class="px-3 py-1.5 bg-paper hairline-all font-mono text-[11px] font-medium text-navy">Adobe Premiere</span>
+              <span class="px-3 py-1.5 bg-paper hairline-all font-mono text-[11px] font-medium text-navy">Blender</span>
+              <span class="px-3 py-1.5 bg-paper hairline-all font-mono text-[11px] font-medium text-navy">Glyphs</span>
+              <span class="px-3 py-1.5 bg-paper hairline-all font-mono text-[11px] font-medium text-navy">Procreate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION 4: CLOSING FOOTER (Faithful Recreation of PDF Back Cover — Page 71) -->
+  <footer id="contact" class="bg-navy text-cream border-t-[6px] border-terracotta">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10 pt-10 pb-8">
+      <!-- Top Contact Bar -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-8 border-b border-cream/15 font-mono text-xs">
+        <button onclick="copyText('mstar0296@gmail.com', 'Copied mstar0296@gmail.com')" class="text-left hover:text-terracotta transition-colors">
+          mstar0296@gmail.com
+        </button>
+        <a href="https://www.behance.net/mohmmed-_-772x" target="_blank" rel="noopener" class="hover:text-terracotta transition-colors">
+          https://www.behance.net/mohmmed-_-772x
+        </a>
+        <a href="tel:+97333237044" class="hover:text-terracotta transition-colors">
+          +973 3323 7044
+        </a>
+      </div>
+
+      <!-- Main Back Cover Content -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end py-12 lg:py-16">
+        <div class="lg:col-span-7 flex flex-col justify-between gap-10">
+          <div>
+            <div class="text-2xl sm:text-3xl lg:text-4xl font-bold leading-snug tracking-[-0.01em] text-cream">
+              Let's create new<br/>
+              <span class="font-serif italic font-normal text-4xl sm:text-5xl text-cream/95">projects &amp; work together!</span>
+            </div>
+            <button onclick="copyText('mstar0296@gmail.com', 'Email copied — let’s collaborate!')"
+              class="inline-flex items-center gap-2 mt-6 font-mono text-xs uppercase tracking-[0.14em] text-terracotta hover:text-cream transition-colors font-semibold">
+              Contact me <span class="text-base">↗</span>
+            </button>
+          </div>
+          <div class="font-serif italic text-[clamp(4.5rem,11vw,9.5rem)] leading-[0.85] text-cream tracking-[-0.02em]">
+            Thanks!
+          </div>
+        </div>
+
+        <!-- Iconic Retro Yellow CRT Desktop Computer SVG -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <svg viewBox="0 0 380 300" class="w-full max-w-[380px] h-auto" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Retro yellow CRT desktop computer">
+            <!-- Base shadow -->
+            <ellipse cx="192" cy="278" rx="152" ry="14" fill="#0E0C26" fill-opacity="0.65"/>
+            <!-- Back yellow housing -->
+            <polygon points="88,42 296,24 334,54 334,186 296,214 88,214" fill="#D9A31E"/>
+            <polygon points="296,24 334,54 334,186 296,214" fill="#B98512"/>
+            <!-- Front CRT cabinet -->
+            <rect x="74" y="38" width="222" height="168" rx="14" fill="#F2C12E" stroke="#8C640B" stroke-width="2"/>
+            <!-- Side vents on right face -->
+            <g fill="#7A5608">
+              <rect x="306" y="72" width="18" height="4" rx="1"/>
+              <rect x="306" y="82" width="18" height="4" rx="1"/>
+              <rect x="306" y="92" width="18" height="4" rx="1"/>
+              <rect x="306" y="102" width="18" height="4" rx="1"/>
+              <rect x="306" y="112" width="18" height="4" rx="1"/>
+            </g>
+            <!-- Monitor Bezel -->
+            <rect x="92" y="54" width="186" height="122" rx="10" fill="#2A2D33"/>
+            <!-- Curved CRT Glass -->
+            <rect x="104" y="64" width="162" height="100" rx="14" fill="#465256"/>
+            <!-- Screen reflection -->
+            <path d="M114 78 Q155 68 205 74 Q145 92 114 134 Z" fill="#FFFFFF" fill-opacity="0.14"/>
+            <text x="185" y="122" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="#A6D89B" fill-opacity="0.85">MS_2026.EXE_</text>
+            <!-- Floppy drive slot + LED -->
+            <rect x="190" y="186" width="54" height="7" rx="2" fill="#2A2D33"/>
+            <circle cx="256" cy="189.5" r="3" fill="#4ADE80"/>
+            <!-- Small badge -->
+            <rect x="104" y="185" width="32" height="8" rx="1" fill="#C84B31"/>
+            <!-- Lower angled keyboard deck -->
+            <polygon points="56,214 318,214 342,262 32,262" fill="#E5B222" stroke="#8C640B" stroke-width="2"/>
+            <polygon points="32,262 342,262 342,272 32,272" fill="#B98512"/>
+            <!-- Recessed Keyboard Tray -->
+            <polygon points="74,220 300,220 318,252 56,252" fill="#3D3C3A"/>
+            <!-- Mechanical Key rows -->
+            <g fill="#C9C3B4">
+              <rect x="80" y="224" width="16" height="6" rx="1"/><rect x="99" y="224" width="16" height="6" rx="1"/><rect x="118" y="224" width="16" height="6" rx="1"/><rect x="137" y="224" width="16" height="6" rx="1"/><rect x="156" y="224" width="16" height="6" rx="1"/><rect x="175" y="224" width="16" height="6" rx="1"/><rect x="194" y="224" width="16" height="6" rx="1"/><rect x="213" y="224" width="16" height="6" rx="1"/><rect x="232" y="224" width="16" height="6" rx="1"/><rect x="251" y="224" width="16" height="6" rx="1"/><rect x="270" y="224" width="24" height="6" rx="1" fill="#C84B31"/>
+              <rect x="74" y="233" width="22" height="6" rx="1"/><rect x="99" y="233" width="16" height="6" rx="1"/><rect x="118" y="233" width="16" height="6" rx="1"/><rect x="137" y="233" width="16" height="6" rx="1"/><rect x="156" y="233" width="16" height="6" rx="1"/><rect x="175" y="233" width="16" height="6" rx="1"/><rect x="194" y="233" width="16" height="6" rx="1"/><rect x="213" y="233" width="16" height="6" rx="1"/><rect x="232" y="233" width="16" height="6" rx="1"/><rect x="251" y="233" width="16" height="6" rx="1"/><rect x="270" y="233" width="28" height="6" rx="1"/>
+              <rect x="68" y="242" width="32" height="6" rx="1"/><rect x="103" y="242" width="128" height="6" rx="1"/><rect x="234" y="242" width="28" height="6" rx="1"/><rect x="265" y="242" width="39" height="6" rx="1"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Bottom Micro Metadata -->
+      <div class="pt-6 border-t border-cream/15 flex flex-col sm:flex-row items-center justify-between gap-2 font-mono text-[10px] tracking-[0.16em] text-cream/60 uppercase">
+        <span>MOHAMED SALEH · VISUAL &amp; BRAND DESIGNER · BAHRAIN POLYTECHNIC · 2026</span>
+        <span>STUDENT ID: 202301080</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CASE STUDY MODAL -->
+  <div id="projectModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/75 backdrop-blur-sm p-3 sm:p-6">
+    <div class="modal-panel bg-cream hairline-all w-full max-w-[1160px] max-h-[92vh] overflow-y-auto flex flex-col shadow-2xl">
+      <!-- Modal Top Bar -->
+      <div class="sticky top-0 z-20 bg-cream/95 backdrop-blur hairline-b px-5 sm:px-7 py-4 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3 min-w-0">
+          <span id="modalNum" class="font-mono text-sm font-bold text-terracotta">01</span>
+          <h3 id="modalTitle" class="text-sm sm:text-base font-extrabold uppercase tracking-[0.06em] text-navy truncate">Project Title</h3>
+          <span id="modalPages" class="hidden sm:inline font-mono text-[11px] text-slateNavy">PP. 07–13</span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button onclick="navigateProject(-1)" class="px-2.5 py-1.5 font-mono text-xs hairline-all bg-paper hover:bg-navy hover:text-cream transition-colors" title="Previous Project">← Prev</button>
+          <button onclick="navigateProject(1)" class="px-2.5 py-1.5 font-mono text-xs hairline-all bg-paper hover:bg-navy hover:text-cream transition-colors" title="Next Project">Next →</button>
+          <button onclick="closeModal('projectModal')" class="w-8 h-8 flex items-center justify-center hairline-all bg-navy text-cream hover:bg-terracotta transition-colors font-mono text-sm" aria-label="Close">✕</button>
+        </div>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-5 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- Left 8 cols: Multi-Plate Carousel -->
+        <div class="lg:col-span-8 flex flex-col gap-4">
+          <div id="modalPlateStage" class="relative bg-paper hairline-all min-h-[300px] sm:min-h-[420px] flex items-center justify-center overflow-hidden">
+            <!-- Active plate injected here -->
+          </div>
+          <!-- Carousel Controls -->
+          <div class="flex items-center justify-between gap-4">
+            <button onclick="changePlate(-1)" class="px-3 py-1.5 font-mono text-[11px] hairline-all bg-paper hover:bg-navy hover:text-cream transition-colors">← Prev Plate</button>
+            <div id="modalPlateDots" class="flex items-center gap-2"></div>
+            <button onclick="changePlate(1)" class="px-3 py-1.5 font-mono text-[11px] hairline-all bg-paper hover:bg-navy hover:text-cream transition-colors">Next Plate →</button>
+          </div>
+          <div id="modalPlateCaption" class="font-mono text-[11px] text-slateNavy text-center"></div>
+        </div>
+
+        <!-- Right 4 cols: Specs & Swatches -->
+        <div class="lg:col-span-4 flex flex-col gap-6">
+          <div>
+            <div id="modalCategory" class="font-mono text-[10px] uppercase tracking-[0.14em] text-terracotta font-semibold mb-1">Category</div>
+            <p id="modalSubtitle" class="font-serif italic text-2xl text-navy leading-snug mb-3"></p>
+            <p id="modalDesc" class="text-xs sm:text-[13px] leading-relaxed text-slateNavy font-medium"></p>
+          </div>
+
+          <div class="hairline-t pt-4 space-y-3 text-xs">
+            <div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-slateNavy/70">Discipline</div>
+              <div id="modalDiscipline" class="font-semibold text-navy mt-0.5"></div>
+            </div>
+            <div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-slateNavy/70">Specifications</div>
+              <div id="modalSpecs" class="font-semibold text-navy mt-0.5"></div>
+            </div>
+            <div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-slateNavy/70">Tools</div>
+              <div id="modalTools" class="font-mono text-[11px] text-navy mt-0.5"></div>
+            </div>
+            <div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-slateNavy/70">Year</div>
+              <div id="modalYear" class="font-mono text-[11px] text-navy mt-0.5"></div>
+            </div>
+          </div>
+
+          <!-- Clickable Color Swatches -->
+          <div class="hairline-t pt-4">
+            <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-slateNavy/70 mb-2.5">Color Palette (click to copy)</div>
+            <div id="modalSwatches" class="grid grid-cols-2 gap-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRINTABLE CV MODAL -->
+  <div id="cvModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/75 backdrop-blur-sm p-3 sm:p-6">
+    <div class="modal-panel bg-cream hairline-all w-full max-w-[920px] max-h-[92vh] overflow-y-auto shadow-2xl">
+      <div class="no-print sticky top-0 z-10 bg-cream hairline-b px-6 py-3.5 flex items-center justify-between">
+        <span class="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-navy">Curriculum Vitae — Preview</span>
+        <div class="flex items-center gap-2">
+          <button onclick="window.print()" class="px-3.5 py-1.5 bg-terracotta text-cream font-mono text-[11px] font-semibold hover:bg-navy transition-colors">Print / Save PDF</button>
+          <button onclick="closeModal('cvModal')" class="w-8 h-8 hairline-all bg-navy text-cream font-mono text-sm hover:bg-terracotta transition-colors">✕</button>
+        </div>
+      </div>
+      <div id="cvPrintArea" class="grid grid-cols-1 md:grid-cols-12 bg-paper">
+        <!-- Navy Sidebar -->
+        <aside class="md:col-span-4 bg-navy text-cream p-7 flex flex-col justify-between gap-8">
+          <div>
+            <div class="w-12 h-12 mb-5">
+              <svg viewBox="0 0 40 40" fill="none"><rect width="40" height="40" fill="#EFE5C3"/><path d="M9 29V11L15 21L21 11V29" stroke="#221E52" stroke-width="2.6"/><path d="M31 15C31 12.8 29.2 11.5 26.8 11.5C24.4 11.5 22.8 12.8 22.8 14.8C22.8 16.9 24.4 17.8 26.8 18.6C29.4 19.4 31.2 20.5 31.2 23.2C31.2 26 29.1 28.2 26.2 28.2C23.5 28.2 22 26.8 21.8 24.6" stroke="#C84B31" stroke-width="2.6"/></svg>
+            </div>
+            <h3 class="text-xl font-black uppercase tracking-[0.06em]">Mohamed Saleh</h3>
+            <p class="font-mono text-[11px] text-terracotta mt-1">Visual &amp; Brand Designer</p>
+            <div class="mt-7 space-y-2.5 font-mono text-[11px] text-cream/85">
+              <div>mstar0296@gmail.com</div>
+              <div>+973 3323 7044</div>
+              <div>behance.net/mohmmed-_-772x</div>
+              <div>Manama, Bahrain</div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-cream/15">
+              <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-terracotta mb-3">Software</div>
+              <ul class="text-xs space-y-1.5 text-cream/90">
+                <li>Adobe Illustrator</li>
+                <li>Adobe Photoshop</li>
+                <li>Adobe InDesign</li>
+                <li>Adobe Premiere</li>
+                <li>Blender · Glyphs · Procreate</li>
+              </ul>
+            </div>
+          </div>
+          <div class="font-mono text-[10px] text-cream/55">
+            Bahrain Polytechnic<br/>Student ID: 202301080
+          </div>
+        </aside>
+        <!-- Main Content -->
+        <div class="md:col-span-8 p-7 sm:p-9 space-y-7 text-navy">
+          <div>
+            <div class="font-mono text-[10px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-2">Profile</div>
+            <p class="text-xs sm:text-[13px] leading-relaxed text-slateNavy font-medium">
+              Graphic designer from Bahrain, studying at Bahrain Polytechnic, shaping cultural ideas into visual systems that are clear and easy to remember. Every project begins with a grid and a story, then picks up a playful touch and a thoughtful print finish.
+            </p>
+          </div>
+          <div class="hairline-t pt-5">
+            <div class="font-mono text-[10px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-3">Education</div>
+            <div class="flex justify-between items-baseline">
+              <div class="font-bold text-sm">Bahrain Polytechnic — Visual Design</div>
+              <div class="font-mono text-[11px] text-slateNavy">2023–2026</div>
+            </div>
+            <p class="text-xs text-slateNavy mt-1">Focus: Brand Identity, Structural Packaging, Editorial Grid Systems, Typography &amp; Illustration.</p>
+          </div>
+          <div class="hairline-t pt-5">
+            <div class="font-mono text-[10px] uppercase tracking-[0.16em] text-terracotta font-semibold mb-3">Selected Projects</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div class="p-3 bg-cream/60 hairline-all"><span class="font-mono text-terracotta font-bold">01</span> <strong>Bubbletone</strong> — Typeface Specimen</div>
+              <div class="p-3 bg-cream/60 hairline-all"><span class="font-mono text-terracotta font-bold">02</span> <strong>Annual Report 2024</strong> — Editorial</div>
+              <div class="p-3 bg-cream/60 hairline-all"><span class="font-mono text-terracotta font-bold">03</span> <strong>Arcade Brew</strong> — Packaging</div>
+              <div class="p-3 bg-cream/60 hairline-all"><span class="font-mono text-terracotta font-bold">04</span> <strong>Echo Keeper</strong> — Storybook</div>
+              <div class="p-3 bg-cream/60 hairline-all"><span class="font-mono text-terracotta font-bold">05</span> <strong>HAWA</strong> — Beverage Packaging</div>
+              <div class="p-3 bg-cream/60 hairline-all"><span class="font-mono text-terracotta font-bold">06</span> <strong>UMBRA</strong> — Apothecary Brand</div>
+              <div class="p-3 bg-cream/60 hairline-all"><span class="font-mono text-terracotta font-bold">07</span> <strong>Rise Together</strong> — Campaign</div>
+              <div class="p-3 bg-cream/60 hairline-all"><span class="font-mono text-terracotta font-bold">08</span> <strong>Bahrain Design Week</strong> — Guidelines</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VC8301 PROJECT 2.1 PROTOTYPE MAP MODAL -->
+  <div id="protoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/75 backdrop-blur-sm p-3 sm:p-6">
+    <div class="modal-panel bg-cream hairline-all w-full max-w-[980px] max-h-[92vh] overflow-y-auto shadow-2xl">
+      <div class="sticky top-0 z-10 bg-cream hairline-b px-6 py-4 flex items-center justify-between">
+        <div>
+          <div class="font-mono text-[10px] text-terracotta uppercase tracking-[0.14em] font-semibold">VC8301 · PROJECT 2.1</div>
+          <h3 class="text-base font-black uppercase text-navy">Figma Backup Prototype &amp; Submission Map</h3>
+        </div>
+        <button onclick="closeModal('protoModal')" class="w-8 h-8 hairline-all bg-navy text-cream font-mono text-sm hover:bg-terracotta transition-colors">✕</button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-8">
+        <!-- 6 Submission Folders -->
+        <div>
+          <div class="font-mono text-[11px] uppercase tracking-[0.14em] text-terracotta font-semibold mb-3">01–06 Submission Architecture</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs">
+            <div class="p-4 bg-paper hairline-all"><div class="font-mono text-terracotta font-bold mb-1">01 / PRINT PORTFOLIO</div><p class="text-slateNavy">Cover PDF, Inside Pages PDF, Spec Sheet (CMYK/bleed/crop), Digital Combined PDF.</p></div>
+            <div class="p-4 bg-paper hairline-all"><div class="font-mono text-terracotta font-bold mb-1">02 / WEBSITE</div><p class="text-slateNavy">Live Portfolio Link, Full Screenshots, Backup Figma Prototype (1440px &amp; 390px).</p></div>
+            <div class="p-4 bg-paper hairline-all"><div class="font-mono text-terracotta font-bold mb-1">03 / COLLATERALS</div><p class="text-slateNavy">Business Card, CV &amp; Cover Letter (print + digital combined versions).</p></div>
+            <div class="p-4 bg-paper hairline-all"><div class="font-mono text-terracotta font-bold mb-1">04 / ONLINE PRESENCE</div><p class="text-slateNavy">LinkedIn, Instagram &amp; Behance links + Projects 1–4 screenshots.</p></div>
+            <div class="p-4 bg-paper hairline-all"><div class="font-mono text-terracotta font-bold mb-1">05 / PROCESS BOOK</div><p class="text-slateNavy">PDF Documentation, process, testing &amp; research evidence.</p></div>
+            <div class="p-4 bg-paper hairline-all"><div class="font-mono text-terracotta font-bold mb-1">06 / COVER SHEET</div><p class="text-slateNavy">Official Submission Cover Sheet &amp; Project 2.1 metadata (ID: 202301080).</p></div>
+          </div>
+        </div>
+        <!-- Grid & Tokens -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 font-mono text-[11px]">
+          <div class="p-3 bg-navy text-cream">Desktop Frame: <strong>1440 × auto</strong> (12-col grid)</div>
+          <div class="p-3 bg-navy text-cream">Mobile Frame: <strong>390 × auto</strong> (4-col grid)</div>
+          <div class="p-3 bg-terracotta text-cream">Tokens: #EFE5C3 · #221E52 · #C84B31</div>
+        </div>
+        <!-- PDF Page Export Cheat Sheet -->
+        <div>
+          <div class="font-mono text-[11px] uppercase tracking-[0.14em] text-terracotta font-semibold mb-3">PDF Page → Website Slot Export Cheat Sheet</div>
+          <div class="overflow-x-auto bg-paper hairline-all">
+            <table class="w-full text-left text-xs font-mono border-collapse">
+              <thead>
+                <tr class="hairline-b text-[10px] uppercase text-slateNavy">
+                  <th class="py-2.5 px-4">Slot</th>
+                  <th class="py-2.5 px-4">PDF Pages</th>
+                  <th class="py-2.5 px-4">Recommended Export</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-navy/10">
+                <tr><td class="py-2 px-4 font-semibold">Hero Cover Flatlay</td><td class="py-2 px-4">Page 1</td><td class="py-2 px-4 text-slateNavy">JPG · 1600px wide</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">01 Bubbletone</td><td class="py-2 px-4">Pages 8–14</td><td class="py-2 px-4 text-slateNavy">PNG · 1400px spreads</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">02 Annual Report</td><td class="py-2 px-4">Pages 16–22</td><td class="py-2 px-4 text-slateNavy">JPG · 1400px spreads</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">03 Arcade Brew</td><td class="py-2 px-4">Pages 24–30</td><td class="py-2 px-4 text-slateNavy">JPG · 1400px mockups</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">04 Echo Keeper</td><td class="py-2 px-4">Pages 32–38</td><td class="py-2 px-4 text-slateNavy">JPG · 1400px spreads</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">05 HAWA</td><td class="py-2 px-4">Pages 40–46</td><td class="py-2 px-4 text-slateNavy">JPG · 1400px mockups</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">06 UMBRA</td><td class="py-2 px-4">Pages 48–54</td><td class="py-2 px-4 text-slateNavy">JPG · 1400px mockups</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">07 Rise Together</td><td class="py-2 px-4">Pages 56–62</td><td class="py-2 px-4 text-slateNavy">JPG · 1400px placements</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">08 Bahrain Design Week</td><td class="py-2 px-4">Pages 64–70</td><td class="py-2 px-4 text-slateNavy">JPG · 1400px spreads</td></tr>
+                <tr><td class="py-2 px-4 font-semibold">Back Cover / CRT</td><td class="py-2 px-4">Page 71</td><td class="py-2 px-4 text-slateNavy">Reference only</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] hidden px-4 py-2.5 bg-navy text-cream border border-terracotta font-mono text-xs shadow-xl toast-anim"></div>
+
+  <script>
+    // =========================================================
+    // PORTFOLIO DATA (All 8 Projects + Bespoke Inline SVG Art)
+    // =========================================================
+    const projects = [
+      {
+        id: '01',
+        title: 'BUBBLETONE',
+        fullTitle: 'BUBBLETONE: Typeface Specimen',
+        category: 'Type & Illustration',
+        year: '2025',
+        pages: '07–13',
+        subtitle: 'Retro arcade typography — insert coin to continue.',
+        discipline: 'Typeface Design, Letterform Specimen & Printed Publication',
+        specs: '10 Pages, A4 Specimen, 16 Custom Pixel Icon Glyphs & Character Set',
+        tools: 'Adobe Illustrator, Adobe InDesign, Glyphs',
+        description: 'Bold, playful display typeface inspired by 1980s retro arcade culture with heavy, bubbly letterforms, layered dimensional drop shadows, and high-score styling where typographic hierarchy is structured as game levels.',
+        swatches: [
+          { name: 'Arcade Blue', hex: '#293991' },
+          { name: 'Score Yellow', hex: '#FED23E' },
+          { name: 'Shadow Orange', hex: '#E8692A' },
+          { name: 'Button Red', hex: '#D7282F' },
+        ],
+        thumbSvg: () => `
+          <svg viewBox="0 0 420 270" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="270" fill="#293991"/>
+            <!-- Pixel stars -->
+            <g fill="#FED23E">
+              <rect x="44" y="42" width="6" height="6"/><rect x="38" y="48" width="18" height="6"/><rect x="44" y="54" width="6" height="6"/>
+              <rect x="364" y="56" width="5" height="5"/><rect x="359" y="61" width="15" height="5"/><rect x="364" y="66" width="5" height="5"/>
+              <rect x="78" y="196" width="5" height="5"/><rect x="73" y="201" width="15" height="5"/><rect x="78" y="206" width="5" height="5"/>
+            </g>
+            <!-- Arcade Cabinet -->
+            <g transform="translate(132, 24)">
+              <rect x="12" y="12" width="132" height="218" fill="#172052"/>
+              <rect x="18" y="18" width="120" height="32" fill="#3D78B8" stroke="#FED23E" stroke-width="4"/>
+              <text x="78" y="41" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="18" font-weight="900" fill="#FED23E">ARCADE</text>
+              <rect x="24" y="62" width="108" height="72" fill="#121426" stroke="#D7282F" stroke-width="4"/>
+              <text x="78" y="96" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="15" font-weight="600" fill="#FED23E">START</text>
+              <text x="78" y="114" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#4ADE80">+5000 PTS</text>
+              <!-- Control Deck -->
+              <polygon points="10,144 146,144 156,174 0,174" fill="#4A486B"/>
+              <line x1="48" y1="158" x2="48" y2="136" stroke="#E6E6E6" stroke-width="4"/>
+              <circle cx="48" cy="133" r="8" fill="#D7282F"/>
+              <circle cx="102" cy="158" r="7" fill="#4ADE80"/>
+              <circle cx="122" cy="158" r="7" fill="#D7282F"/>
+              <!-- Lower cabinet -->
+              <rect x="12" y="174" width="132" height="56" fill="#B82935"/>
+              <rect x="52" y="188" width="52" height="28" fill="#1E2030" stroke="#FED23E" stroke-width="2"/>
+              <rect x="64" y="196" width="8" height="12" fill="#D7282F"/>
+              <rect x="84" y="196" width="8" height="12" fill="#D7282F"/>
+            </g>
+            <!-- Floating coin -->
+            <circle cx="348" cy="138" r="18" fill="#FED23E" stroke="#E8692A" stroke-width="4"/>
+            <text x="348" y="144" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="16" font-weight="700" fill="#E8692A">$</text>
+            <!-- Hearts -->
+            <g fill="#D7282F" transform="translate(36, 98)">
+              <rect x="4" y="0" width="8" height="4"/><rect x="16" y="0" width="8" height="4"/>
+              <rect x="0" y="4" width="28" height="8"/><rect x="4" y="12" width="20" height="4"/><rect x="8" y="16" width="12" height="4"/><rect x="12" y="20" width="4" height="4"/>
+            </g>
+          </svg>
+        `,
+        plates: [
+          {
+            caption: 'Plate 01 — Hero Pixel-Art Arcade Cabinet Specimen on Arcade Blue (#293991)',
+            render: () => `
+              <div class="w-full h-full bg-[#293991] p-6 sm:p-10 flex flex-col items-center justify-center text-center">
+                <div class="font-mono text-[10px] tracking-[0.2em] text-[#FED23E] mb-3">CHAPTER 01 · HERO SPECIMEN</div>
+                <div class="text-4xl sm:text-6xl font-black tracking-tight text-[#FED23E] mb-5" style="text-shadow: 5px 5px 0 #E8692A;">BUBBLETONE</div>
+                <svg viewBox="0 0 360 190" class="w-full max-w-[340px]" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="108" y="8" width="144" height="174" fill="#182052" stroke="#FED23E" stroke-width="3"/>
+                  <rect x="118" y="18" width="124" height="28" fill="#3D78B8"/>
+                  <text x="180" y="38" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="16" font-weight="900" fill="#FED23E">ARCADE</text>
+                  <rect x="124" y="56" width="112" height="58" fill="#111322"/>
+                  <text x="180" y="84" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600" fill="#FED23E">GAME OVER</text>
+                  <text x="180" y="102" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" fill="#4ADE80">PRESS START</text>
+                  <line x1="146" y1="138" x2="146" y2="118" stroke="#fff" stroke-width="4"/>
+                  <circle cx="146" cy="116" r="7" fill="#D7282F"/>
+                  <circle cx="198" cy="134" r="6" fill="#4ADE80"/>
+                  <circle cx="218" cy="134" r="6" fill="#D7282F"/>
+                  <rect x="150" y="150" width="60" height="24" fill="#B82935"/>
+                  <!-- Side icons -->
+                  <circle cx="52" cy="96" r="20" fill="#FED23E" stroke="#E8692A" stroke-width="4"/>
+                  <text x="52" y="103" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="18" font-weight="700" fill="#E8692A">$</text>
+                  <g fill="#D7282F" transform="translate(292, 82)">
+                    <rect x="4" y="0" width="8" height="4"/><rect x="16" y="0" width="8" height="4"/><rect x="0" y="4" width="28" height="8"/><rect x="4" y="12" width="20" height="4"/><rect x="8" y="16" width="12" height="4"/><rect x="12" y="20" width="4" height="4"/>
+                  </g>
+                </svg>
+                <div class="font-mono text-[11px] text-white/80 mt-4">INSERT COIN TO CONTINUE · +5000 POINTS</div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 02 — Concept & 6-Box Retro Arcade Icon Glyphs Spread',
+            render: () => `
+              <div class="w-full h-full grid grid-cols-1 sm:grid-cols-2 bg-[#293991] text-white p-5 sm:p-8 gap-6">
+                <div class="border border-white/20 p-5 flex flex-col justify-between">
+                  <div>
+                    <div class="flex justify-between items-center font-mono text-[10px] text-[#FED23E] mb-4">
+                      <span>THE TYPEFACE</span>
+                      <span>HIGH SCORE 16000</span>
+                    </div>
+                    <h4 class="text-2xl font-black text-[#FED23E] mb-3" style="text-shadow: 3px 3px 0 #E8692A;">CONCEPT</h4>
+                    <p class="text-xs leading-relaxed text-white/85">BUBBLETONE is a bold, playful display typeface inspired by retro arcades and classic video games. Every glyph carries a consistent dimensional drop shadow so any word reads as a headline.</p>
+                  </div>
+                  <div class="flex items-center gap-2 mt-6">
+                    <span class="text-[#D7282F] text-xl">♥</span><span class="text-[#D7282F] text-xl">♥</span><span class="text-[#D7282F] text-xl">♥</span>
+                    <div class="flex-1 h-2 bg-white/15 ml-2"><div class="h-full w-3/4 bg-[#E8692A]"></div></div>
+                  </div>
+                </div>
+                <div class="border border-white/20 p-5">
+                  <div class="font-mono text-[10px] text-[#FED23E] mb-3">RETRO ARCADE ICON GLYPHS</div>
+                  <div class="grid grid-cols-3 gap-2.5 text-center font-mono text-[9px]">
+                    <div class="border border-white/25 py-3 px-2"><div class="text-2xl text-[#FED23E]">★</div>STAR</div>
+                    <div class="border border-white/25 py-3 px-2"><div class="text-2xl text-[#FED23E]">●</div>COIN</div>
+                    <div class="border border-white/25 py-3 px-2"><div class="text-2xl text-[#D7282F]">♥</div>HEART</div>
+                    <div class="border border-white/25 py-3 px-2"><div class="text-2xl text-[#D7282F]">🕹</div>JOYSTICK</div>
+                    <div class="border border-white/25 py-3 px-2"><div class="text-2xl text-[#4ADE80]">▤</div>ARCADE</div>
+                    <div class="border border-white/25 py-3 px-2"><div class="text-2xl text-[#E8692A]">◉</div>BUTTONS</div>
+                  </div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 03 — Alphabet Levels 01–04 & High-Score Usage Spread',
+            render: () => `
+              <div class="w-full h-full grid grid-cols-1 sm:grid-cols-2 bg-[#293991] text-white p-5 sm:p-8 gap-6 items-center">
+                <div class="space-y-2.5 font-mono text-xs">
+                  <div class="text-[#FED23E] text-[10px] tracking-[0.14em] mb-2">UPPERCASE ALPHABET LEVELS</div>
+                  <div class="border border-white/25 px-3 py-2 flex justify-between"><span class="text-white/60">LVL 01</span><span class="font-black text-[#FED23E] tracking-[0.2em]">ABCDEF</span></div>
+                  <div class="border border-white/25 px-3 py-2 flex justify-between"><span class="text-white/60">LVL 02</span><span class="font-black text-[#FED23E] tracking-[0.2em]">GHIJKLM</span></div>
+                  <div class="border border-white/25 px-3 py-2 flex justify-between"><span class="text-white/60">LVL 03</span><span class="font-black text-[#FED23E] tracking-[0.2em]">NOPQRST</span></div>
+                  <div class="border border-white/25 px-3 py-2 flex justify-between"><span class="text-white/60">LVL 04</span><span class="font-black text-[#FED23E] tracking-[0.2em]">UVWXYZ</span></div>
+                </div>
+                <div class="text-center space-y-2">
+                  <div class="text-4xl sm:text-5xl font-black text-[#FED23E] leading-none" style="text-shadow: 4px 4px 0 #E8692A;">PLAY</div>
+                  <div class="text-4xl sm:text-5xl font-black text-[#FED23E] leading-none" style="text-shadow: 4px 4px 0 #E8692A;">START</div>
+                  <div class="text-4xl sm:text-5xl font-black text-[#FED23E] leading-none" style="text-shadow: 4px 4px 0 #E8692A;">READY</div>
+                  <div class="font-mono text-[10px] tracking-[0.18em] text-white/80 pt-3">PRESS START TO PLAY</div>
+                </div>
+              </div>
+            `,
+          },
+        ],
+      },
+      {
+        id: '02',
+        title: 'ANNUAL REPORT 2024',
+        fullTitle: 'ANNUAL REPORT 2024: The Next Chapter',
+        category: 'Editorial',
+        year: '2024',
+        pages: '15–21',
+        subtitle: 'Bahrain Polytechnic institutional report.',
+        discipline: 'Editorial Design, Publication Layout & Data Visualization',
+        specs: '39 Pages, Perfect Bound A4 Annual Report, Infographics & Executive Profiles',
+        tools: 'Adobe InDesign, Adobe Illustrator, Adobe Photoshop',
+        description: 'Comprehensive editorial publication design structuring leadership statements, academic developments, student demographics, and financial metrics on a commanding modular grid with geometric angles, cut-out portraits, and data visualization.',
+        swatches: [
+          { name: 'Navy', hex: '#1D2A4A' },
+          { name: 'Vibrant Red', hex: '#EE1D23' },
+          { name: 'Slate', hex: '#55646F' },
+          { name: 'Cyan', hex: '#00D4E6' },
+        ],
+        thumbSvg: () => `
+          <svg viewBox="0 0 420 270" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="270" fill="#F8F9FA"/>
+            <path d="M180 0 H420 V190 C310 190 230 110 180 0 Z" fill="#1D2A4A"/>
+            <path d="M250 18 C320 18 378 65 420 130 V240 H280 C215 190 205 90 250 18 Z" fill="#D9DCE0"/>
+            <path d="M242 18 C275 18 310 30 340 50 C270 35 230 75 215 140 C205 90 218 35 242 18 Z" fill="#00D4E6"/>
+            <!-- Red starburst logo -->
+            <g transform="translate(52, 48)" stroke="#EE1D23" stroke-width="2.5">
+              <line x1="0" y1="-18" x2="0" y2="18"/><line x1="-18" y1="0" x2="18" y2="0"/>
+              <line x1="-12" y1="-12" x2="12" y2="12"/><line x1="12" y1="-12" x2="-12" y2="12"/>
+            </g>
+            <!-- Campus rotunda circle -->
+            <circle cx="152" cy="138" r="56" fill="#1D2A4A" stroke="#00D4E6" stroke-width="4"/>
+            <rect x="118" y="132" width="68" height="38" fill="#B84A39"/>
+            <rect x="128" y="142" width="10" height="18" fill="#1D2A4A"/>
+            <rect x="147" y="142" width="10" height="18" fill="#1D2A4A"/>
+            <rect x="166" y="142" width="10" height="18" fill="#1D2A4A"/>
+            <!-- Bahrain flag -->
+            <line x1="152" y1="132" x2="152" y2="104" stroke="#fff" stroke-width="2"/>
+            <rect x="152" y="106" width="20" height="12" fill="#EE1D23"/>
+            <rect x="152" y="106" width="6" height="12" fill="#fff"/>
+            <!-- Typography -->
+            <text x="38" y="226" font-family="Montserrat, sans-serif" font-size="19" font-weight="900" fill="#1D2A4A">THE NEXT</text>
+            <text x="38" y="248" font-family="Montserrat, sans-serif" font-size="19" font-weight="900" fill="#00B8CC">CHAPTER</text>
+            <text x="386" y="112" text-anchor="end" font-family="Montserrat, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">ANNUAL</text>
+            <text x="386" y="132" text-anchor="end" font-family="Montserrat, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">REPORT</text>
+            <text x="386" y="152" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="#00D4E6">2024</text>
+          </svg>
+        `,
+        plates: [
+          {
+            caption: 'Plate 01 — Bahrain Polytechnic Annual Report 2024 Cover Replica',
+            render: () => `
+              <div class="w-full h-full bg-white p-6 sm:p-10 flex items-center justify-center">
+                <svg viewBox="0 0 420 270" class="w-full max-w-[480px] border border-navy/15 shadow-lg">
+                  <rect width="420" height="270" fill="#FFFFFF"/>
+                  <path d="M180 0 H420 V190 C310 190 230 110 180 0 Z" fill="#1D2A4A"/>
+                  <path d="M250 18 C320 18 378 65 420 130 V240 H280 C215 190 205 90 250 18 Z" fill="#D9DCE0"/>
+                  <path d="M242 18 C275 18 310 30 340 50 C270 35 230 75 215 140 C205 90 218 35 242 18 Z" fill="#00D4E6"/>
+                  <circle cx="152" cy="138" r="56" fill="#1D2A4A" stroke="#00D4E6" stroke-width="4"/>
+                  <rect x="118" y="132" width="68" height="38" fill="#B84A39"/>
+                  <rect x="128" y="142" width="10" height="18" fill="#1D2A4A"/>
+                  <rect x="147" y="142" width="10" height="18" fill="#1D2A4A"/>
+                  <rect x="166" y="142" width="10" height="18" fill="#1D2A4A"/>
+                  <text x="38" y="226" font-family="Montserrat, sans-serif" font-size="19" font-weight="900" fill="#1D2A4A">THE NEXT</text>
+                  <text x="38" y="248" font-family="Montserrat, sans-serif" font-size="19" font-weight="900" fill="#00B8CC">CHAPTER</text>
+                  <text x="386" y="112" text-anchor="end" font-family="Montserrat, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">ANNUAL</text>
+                  <text x="386" y="132" text-anchor="end" font-family="Montserrat, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">REPORT</text>
+                  <text x="386" y="152" text-anchor="end" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600" fill="#00D4E6">2024</text>
+                </svg>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 02 — Chairman Statement & Board of Trustees Modular Spread',
+            render: () => `
+              <div class="w-full h-full grid grid-cols-1 sm:grid-cols-2 bg-white">
+                <div class="p-6 flex flex-col justify-between">
+                  <div>
+                    <div class="font-mono text-[10px] text-[#00B8CC] font-semibold mb-2">ANNUAL REPORT / EXECUTIVE</div>
+                    <h4 class="text-xl font-black text-[#1D2A4A] mb-3">CHAIRMAN STATEMENT</h4>
+                    <p class="text-[11px] leading-relaxed text-[#55646F]">Bahrain Polytechnic was established by Royal Decree to deliver applied, industry-ready tertiary education aligned with Bahrain Economic Vision 2030. Every spread balances commanding navy typography with generous editorial breathing room.</p>
+                  </div>
+                  <div class="font-mono text-[10px] text-[#1D2A4A] pt-4 border-t border-slate-200">02 · TWO-COLUMN MODULAR GRID</div>
+                </div>
+                <div class="bg-[#1D2A4A] p-6 flex flex-col items-center justify-center relative overflow-hidden">
+                  <svg viewBox="0 0 200 200" class="w-40 h-40">
+                    <circle cx="100" cy="100" r="82" fill="none" stroke="#00D4E6" stroke-opacity="0.25" stroke-width="1"/>
+                    <circle cx="100" cy="100" r="58" fill="none" stroke="#00D4E6" stroke-opacity="0.35" stroke-width="1"/>
+                    <polygon points="10,170 110,40 190,40 90,170" fill="#00D4E6" fill-opacity="0.18"/>
+                    <circle cx="100" cy="84" r="24" fill="#EFE5C3"/>
+                    <path d="M56 172 C56 132 144 132 144 172 Z" fill="#EFE5C3"/>
+                  </svg>
+                  <div class="font-mono text-[10px] text-white/80 mt-2">BOARD OF TRUSTEES · P. 06–07</div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 03 — Actual Student Enrolment Growth (PDF Page 22 Data)',
+            render: () => `
+              <div class="w-full h-full bg-white p-6 sm:p-8 flex flex-col justify-between">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                  <div>
+                    <div class="font-mono text-[10px] text-[#1D2A4A]/60 uppercase tracking-[0.12em]">Data Visualization · PDF Page 22</div>
+                    <h4 class="text-lg font-black text-[#1D2A4A]">Student Enrolment Trajectory</h4>
+                  </div>
+                  <div class="flex items-center gap-4 font-mono text-[10px]">
+                    <span class="flex items-center gap-1.5"><span class="w-3 h-3 bg-[#00D4E6] inline-block"></span>Continuing</span>
+                    <span class="flex items-center gap-1.5"><span class="w-3 h-3 bg-[#EE1D23] inline-block"></span>New</span>
+                  </div>
+                </div>
+                <div class="grid grid-cols-5 gap-3 sm:gap-5 items-end h-[220px] pt-6 border-b border-[#1D2A4A]/20">
+                  <!-- SEP-08: 222 -->
+                  <div class="flex flex-col items-center h-full justify-end group" title="SEP-08: 222 New">
+                    <div class="w-full max-w-[54px] flex flex-col justify-end">
+                      <div class="bg-[#EE1D23] text-white font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 32px;">222</div>
+                    </div>
+                  </div>
+                  <!-- FEB-09: 201 + 234 = 435 -->
+                  <div class="flex flex-col items-center h-full justify-end group" title="FEB-09: 201 Cont. + 234 New = 435">
+                    <div class="w-full max-w-[54px] flex flex-col justify-end">
+                      <div class="bg-[#EE1D23] text-white font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 34px;">234</div>
+                      <div class="bg-[#00D4E6] text-[#1D2A4A] font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 29px;">201</div>
+                    </div>
+                  </div>
+                  <!-- SEP-09: 402 + 442 = 844 -->
+                  <div class="flex flex-col items-center h-full justify-end group" title="SEP-09: 402 Cont. + 442 New = 844">
+                    <div class="w-full max-w-[54px] flex flex-col justify-end">
+                      <div class="bg-[#EE1D23] text-white font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 60px;">442</div>
+                      <div class="bg-[#00D4E6] text-[#1D2A4A] font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 56px;">402</div>
+                    </div>
+                  </div>
+                  <!-- FEB-10: 806 + 116 = 922 -->
+                  <div class="flex flex-col items-center h-full justify-end group" title="FEB-10: 806 Cont. + 116 New = 922">
+                    <div class="w-full max-w-[54px] flex flex-col justify-end">
+                      <div class="bg-[#EE1D23] text-white font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 22px;">116</div>
+                      <div class="bg-[#00D4E6] text-[#1D2A4A] font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 112px;">806</div>
+                    </div>
+                  </div>
+                  <!-- SEP-10: 864 + 536 = 1400 -->
+                  <div class="flex flex-col items-center h-full justify-end group" title="SEP-10: 864 Cont. + 536 New = 1,400 Total">
+                    <div class="w-full max-w-[54px] flex flex-col justify-end">
+                      <div class="bg-[#EE1D23] text-white font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 76px;">536</div>
+                      <div class="bg-[#00D4E6] text-[#1D2A4A] font-mono text-[10px] font-semibold flex items-center justify-center" style="height: 122px;">864</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="grid grid-cols-5 gap-3 sm:gap-5 text-center font-mono text-[10px] font-semibold text-[#1D2A4A] pt-2">
+                  <span>SEP-08</span><span>FEB-09</span><span>SEP-09</span><span>FEB-10</span><span>SEP-10</span>
+                </div>
+              </div>
+            `,
+          },
+        ],
+      },
+      {
+        id: '03',
+        title: 'ARCADE BREW',
+        fullTitle: 'ARCADE BREW: Gahwa Quest',
+        category: 'Packaging',
+        year: '2026',
+        pages: '23–29',
+        subtitle: 'Bahraini heritage, gamified.',
+        discipline: 'Structural Packaging Dieline, Identity, Graphic Illustration & Collectibles',
+        specs: '300gsm kraft corrugated cabinet box, 250g coffee pouch, brass dallah, finjan cup & prize ticket',
+        tools: 'Adobe Illustrator, Structural Dielines, 3D Rendering',
+        description: 'Interactive souvenir kit reshaping traditional Bahraini gahwa hospitality through retro arcade packaging—merging corrugated kraft cardstock, 8-bit controls, palm trees, a brass dallah, a mystery finjan box, and a high-score brewing ticket.',
+        swatches: [
+          { name: 'Light Kraft', hex: '#BFA27E' },
+          { name: 'Deep Olive', hex: '#333D2E' },
+          { name: 'Roast Brown', hex: '#4E261A' },
+          { name: 'Raw Bronze', hex: '#9E784B' },
+        ],
+        thumbSvg: () => `
+          <svg viewBox="0 0 420 270" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="270" fill="#BFA27E"/>
+            <rect x="0" y="218" width="420" height="52" fill="#9E784B"/>
+            <!-- Kraft Arcade Cabinet Box -->
+            <g transform="translate(86, 22)">
+              <rect x="0" y="0" width="154" height="210" fill="#D5BC99" stroke="#4E261A" stroke-width="2.5"/>
+              <rect x="10" y="10" width="134" height="34" fill="#EFE5C3" stroke="#4E261A" stroke-width="2"/>
+              <text x="77" y="26" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="11" font-weight="900" fill="#4E261A">ARCADE BREW</text>
+              <text x="77" y="38" text-anchor="middle" font-family="Instrument Serif, serif" font-size="11" font-style="italic" fill="#333D2E">Gahwa Quest</text>
+              <!-- Screen -->
+              <rect x="16" y="54" width="122" height="72" fill="#E6D2B3" stroke="#4E261A" stroke-width="2"/>
+              <!-- Dallah silhouette -->
+              <path d="M77 68 C74 78 66 86 66 100 C66 110 88 110 88 100 C88 86 80 78 77 68 Z" fill="#9E784B" stroke="#4E261A" stroke-width="1.5"/>
+              <path d="M66 92 C56 88 54 78 58 76" fill="none" stroke="#4E261A" stroke-width="2"/>
+              <!-- Control Deck -->
+              <rect x="10" y="132" width="134" height="28" fill="#C9AB82" stroke="#4E261A" stroke-width="1.5"/>
+              <circle cx="44" cy="144" r="9" fill="#C84B31"/>
+              <circle cx="102" cy="146" r="6" fill="#C84B31"/>
+              <circle cx="120" cy="146" r="6" fill="#333D2E"/>
+              <!-- Coin slots -->
+              <rect x="58" y="170" width="38" height="28" fill="#4E261A"/>
+              <rect x="68" y="176" width="6" height="14" fill="#BFA27E"/>
+              <rect x="82" y="176" width="6" height="14" fill="#BFA27E"/>
+            </g>
+            <!-- Brass Dallah beside box -->
+            <g transform="translate(292, 108)">
+              <path d="M24 0 C22 18 6 38 6 66 C6 92 42 92 42 66 C42 38 26 18 24 0 Z" fill="#C99E44" stroke="#4E261A" stroke-width="1.5"/>
+              <path d="M6 52 C-8 44 -14 28 -8 24" fill="none" stroke="#9E784B" stroke-width="4" stroke-linecap="round"/>
+              <path d="M42 42 C58 42 58 72 42 72" fill="none" stroke="#9E784B" stroke-width="4"/>
+            </g>
+            <!-- Finjan cup -->
+            <g transform="translate(332, 196)">
+              <path d="M0 0 H38 L32 32 H6 Z" fill="#F6EFD8" stroke="#4E261A" stroke-width="1.5"/>
+              <line x1="2" y1="8" x2="36" y2="8" stroke="#C84B31" stroke-width="2"/>
+              <line x1="4" y1="20" x2="34" y2="20" stroke="#333D2E" stroke-width="1.5"/>
+            </g>
+          </svg>
+        `,
+        plates: [
+          {
+            caption: 'Plate 01 — Corrugated Kraft Arcade Cabinet Packaging Box',
+            render: () => `
+              <div class="w-full h-full bg-[#D5BC99] p-6 sm:p-10 flex items-center justify-center">
+                <div class="text-center">
+                  <div class="font-mono text-[10px] tracking-[0.2em] text-[#4E261A] mb-2">300GSM KRAFT CORRUGATED DIELINE</div>
+                  <div class="text-3xl font-black text-[#4E261A] uppercase">Arcade Brew: Gahwa Quest</div>
+                  <div class="font-serif italic text-xl text-[#333D2E] mt-1 mb-6">Bahraini heritage, gamified.</div>
+                  <div class="inline-grid grid-cols-3 gap-4 text-left font-mono text-[11px] bg-[#EFE5C3] p-4 border-2 border-[#4E261A]">
+                    <div><div class="text-[#9E784B] text-[9px]">STRUCTURE</div>Cabinet Box</div>
+                    <div><div class="text-[#9E784B] text-[9px]">RITUAL</div>Dallah + Finjan</div>
+                    <div><div class="text-[#9E784B] text-[9px]">GUIDE</div>Prize Ticket</div>
+                  </div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 02 — Mystery Cube Finjan Box & 250g Bahraini Coffee Pouch',
+            render: () => `
+              <div class="w-full h-full bg-[#EFE5C3] p-6 sm:p-10 flex flex-wrap items-center justify-center gap-10">
+                <div class="w-36 h-36 bg-[#BFA27E] border-2 border-[#4E261A] shadow-lg flex items-center justify-center text-7xl font-black text-[#FED23E]" style="text-shadow: 3px 3px 0 #4E261A;">?</div>
+                <div class="w-32 h-44 bg-[#C9AB82] border-2 border-[#4E261A] shadow-lg flex flex-col items-center justify-center p-3 text-center">
+                  <div class="bg-[#F6EFD8] w-full py-4 border border-[#4E261A]/30">
+                    <div class="font-mono text-[9px] text-[#9E784B]">BAHRAINI</div>
+                    <div class="text-lg font-black text-[#4E261A]">TSR</div>
+                    <div class="font-mono text-[9px] text-[#333D2E]">250g COFFEE</div>
+                  </div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 03 — High Score Prize Ticket Brewing Guide (Exact PDF Scores)',
+            render: () => `
+              <div class="w-full h-full bg-[#333D2E] p-6 sm:p-10 flex items-center justify-center">
+                <div class="ticket-zigzag w-full max-w-[360px] text-[#221E52] shadow-2xl">
+                  <div class="px-6 py-4 font-mono text-xs space-y-2.5">
+                    <div class="text-center border-b border-dashed border-[#4E261A]/40 pb-3">
+                      <div class="text-lg font-black font-sans tracking-wider">PRIZE TICKET</div>
+                      <div class="text-[10px] text-[#9E784B]">GAHWA QUEST · HIGH SCORE GUIDE</div>
+                    </div>
+                    <div class="flex justify-between"><span>18,000 Pts</span><span class="font-semibold">Perfect Grind</span></div>
+                    <div class="flex justify-between"><span>58,600 Pts</span><span class="font-semibold">The Sacred Pour</span></div>
+                    <div class="flex justify-between"><span>100,000 Pts</span><span class="font-semibold">Shaking for Completion!</span></div>
+                    <div class="flex justify-between"><span>250,000 Pts</span><span class="font-semibold">Hospitality Unlocked</span></div>
+                    <div class="border-t border-dashed border-[#4E261A]/40 pt-3 flex justify-between font-bold text-sm text-[#C84B31]">
+                      <span>TOTAL SCORE</span><span>410,000 Pts</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            `,
+          },
+        ],
+      },
+      {
+        id: '04',
+        title: 'ECHO KEEPER',
+        fullTitle: 'ECHO KEEPER: Storybook Design',
+        category: 'Type & Illustration',
+        year: '2025',
+        pages: '31–37',
+        subtitle: 'A picture book about listening.',
+        discipline: "Children's Book Illustration, Character Design, Storyboard & Book Layout",
+        specs: '22 Pages, A5 Landscape Illustrated Book, Hardcover & Uncoated Interior',
+        tools: 'Adobe Illustrator, Photoshop, Procreate, Adobe InDesign',
+        description: 'Magical realism children’s picture book following Silas, a young guardian who lives inside an ancient cedar tree and stores vanishing echoes inside glowing glass jars to return sound to a silent village.',
+        swatches: [
+          { name: 'Warm Sand', hex: '#EAC18E' },
+          { name: 'Dark Brown', hex: '#5E4222' },
+          { name: 'Charcoal Olive', hex: '#423E2E' },
+          { name: 'Burnt Orange', hex: '#B26528' },
+        ],
+        thumbSvg: () => `
+          <svg viewBox="0 0 420 270" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <linearGradient id="echoSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#8CB8C9"/>
+              <stop offset="55%" stop-color="#F2D7B6"/>
+              <stop offset="100%" stop-color="#E5A272"/>
+            </linearGradient>
+            <rect width="420" height="270" fill="url(#echoSky)"/>
+            <!-- Pine forest horizon -->
+            <path d="M0 220 L28 165 L52 220 L76 178 L104 220 L132 184 L160 220 L190 175 L220 220 L250 185 L280 220 L310 172 L344 220 L380 180 L420 220 V270 H0 Z" fill="#2F3B30"/>
+            <!-- Ancient Cedar Hollow Tree -->
+            <path d="M0 0 H148 C108 55 96 145 138 220 C168 240 202 250 222 270 H0 Z" fill="#423222"/>
+            <path d="M120 0 C158 32 185 68 188 112" stroke="#5E4222" stroke-width="14" fill="none"/>
+            <!-- Glowing Glass Jars -->
+            <rect x="34" y="102" width="22" height="32" rx="4" fill="#38BDF8" stroke="#EFE5C3" stroke-width="1.5"/>
+            <rect x="64" y="96" width="22" height="38" rx="4" fill="#F59E0B" stroke="#EFE5C3" stroke-width="1.5"/>
+            <rect x="38" y="148" width="24" height="34" rx="4" fill="#A78BFA" stroke="#EFE5C3" stroke-width="1.5"/>
+            <rect x="70" y="152" width="20" height="30" rx="4" fill="#FB7185" stroke="#EFE5C3" stroke-width="1.5"/>
+            <!-- Title -->
+            <text x="278" y="98" text-anchor="middle" font-family="Instrument Serif, serif" font-size="44" fill="#EFE5C3" style="filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4))">ECHO</text>
+            <text x="278" y="138" text-anchor="middle" font-family="Instrument Serif, serif" font-size="44" fill="#EFE5C3" style="filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4))">KEEPER</text>
+            <text x="278" y="160" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="2" fill="#423222">BY MOHAMED SALEH</text>
+          </svg>
+        `,
+        plates: [
+          {
+            caption: 'Plate 01 — Hardcover Book Illustration: Hollow Cedar Tree & Glowing Echo Jars',
+            render: () => `
+              <div class="w-full h-full bg-[#242329] p-6 sm:p-10 flex items-center justify-center">
+                <div class="w-full max-w-[460px] shadow-2xl border border-white/10">
+                  <svg viewBox="0 0 420 270" class="w-full h-auto block">
+                    <rect width="420" height="270" fill="#EAC18E"/>
+                    <path d="M0 0 H155 C115 65 102 150 150 230 H0 Z" fill="#423222"/>
+                    <rect x="42" y="102" width="24" height="36" rx="4" fill="#38BDF8"/>
+                    <rect x="76" y="96" width="24" height="42" rx="4" fill="#F59E0B"/>
+                    <rect x="48" y="152" width="24" height="34" rx="4" fill="#A78BFA"/>
+                    <text x="280" y="114" text-anchor="middle" font-family="Instrument Serif, serif" font-size="46" fill="#423222">ECHO KEEPER</text>
+                    <text x="280" y="142" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="10" fill="#5E4222">A PICTURE BOOK ABOUT LISTENING</text>
+                  </svg>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 02 — Scene 01: The Keeper’s Tree Spread',
+            render: () => `
+              <div class="w-full h-full grid grid-cols-1 sm:grid-cols-2 bg-gradient-to-b from-[#9BC1D1] via-[#F4DEC2] to-[#E6A979] p-6 sm:p-10 items-center gap-6">
+                <div class="flex justify-center gap-3">
+                  <div class="w-10 h-16 bg-sky-400/80 border-2 border-[#423222] rounded-t-md"></div>
+                  <div class="w-12 h-20 bg-amber-400/85 border-2 border-[#423222] rounded-t-md -mt-4"></div>
+                  <div class="w-10 h-14 bg-violet-400/80 border-2 border-[#423222] rounded-t-md mt-2"></div>
+                </div>
+                <p class="font-serif italic text-xl sm:text-2xl text-[#423222] leading-snug">
+                  “In the hollow of an ancient cedar with silver bark, lived a boy named Silas. While others collected smooth river stones, Silas collected echoes.”
+                </p>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 03 — Scene 02 & 03: Silent Village vs Sound Returns',
+            render: () => `
+              <div class="w-full h-full grid grid-cols-1 sm:grid-cols-2">
+                <div class="bg-[#C9CCD0] p-8 flex flex-col justify-center items-center text-center">
+                  <div class="font-mono text-[10px] tracking-[0.16em] text-slate-600 mb-3">02 · SILENCE</div>
+                  <div class="text-4xl mb-3 text-slate-500">〰</div>
+                  <p class="text-xs text-slate-700 max-w-xs">A great silence swept across the valley, swallowing every sound. Only a grey mist emerged from the village well.</p>
+                </div>
+                <div class="bg-gradient-to-br from-[#293991] via-[#B26528] to-[#EAC18E] p-8 flex flex-col justify-center items-center text-center text-white">
+                  <div class="font-mono text-[10px] tracking-[0.16em] text-[#FED23E] mb-3">03 · SOUND RETURNS</div>
+                  <div class="text-4xl mb-3 text-[#FED23E]">♪ ♫ ♪</div>
+                  <p class="text-xs text-white/95 max-w-xs">When Silas opened his glass jars, ribbons of colour and music swirled across the sky.</p>
+                </div>
+              </div>
+            `,
+          },
+        ],
+      },
+      {
+        id: '05',
+        title: 'HAWA',
+        fullTitle: 'HAWA: Sparkling Botanical Tea',
+        category: 'Packaging',
+        year: '2026',
+        pages: '39–45',
+        subtitle: 'Bold by flavor — small-batch botanical brew.',
+        discipline: 'Brand Identity, Surface Design, Structural Packaging & Collateral',
+        specs: '330ml Slim Aluminum Cans, 4-Pack Cardboard Carrier & Patterned Coasters',
+        tools: 'Adobe Illustrator, Photoshop, 3D Mockups',
+        description: 'Three-flavor artisanal sparkling botanical tea line in 330ml slim cans with saturated color coding, geometric botanical illustrations, color-matched pull tabs, custom kraft 4-pack carrier, and circular coasters.',
+        swatches: [
+          { name: 'Hibiscus Red', hex: '#D6333F' },
+          { name: 'Yuzu Lime', hex: '#C5CE3B' },
+          { name: 'Pomegranate Berry', hex: '#8E1F52' },
+          { name: 'Warm Blush', hex: '#F9C9A9' },
+        ],
+        thumbSvg: () => `
+          <svg viewBox="0 0 420 270" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="270" fill="#2A2B30"/>
+            <rect x="0" y="210" width="420" height="60" fill="#1C1D22"/>
+            <!-- Can 1: Hibiscus -->
+            <g transform="translate(66, 34)">
+              <rect x="0" y="8" width="76" height="176" rx="6" fill="#D6333F"/>
+              <ellipse cx="38" cy="8" rx="38" ry="6" fill="#D1D5DB"/>
+              <text x="38" y="64" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="18" font-weight="900" fill="#FFFFFF">HAWA</text>
+              <text x="38" y="76" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="6" fill="#F9C9A9">01 · HIBISCUS</text>
+              <circle cx="38" cy="126" r="22" fill="#F9C9A9" fill-opacity="0.3"/>
+              <circle cx="38" cy="126" r="14" fill="#E11D48" stroke="#FFFFFF" stroke-width="2"/>
+            </g>
+            <!-- Can 2: Yuzu -->
+            <g transform="translate(172, 34)">
+              <rect x="0" y="8" width="76" height="176" rx="6" fill="#C5CE3B"/>
+              <ellipse cx="38" cy="8" rx="38" ry="6" fill="#D1D5DB"/>
+              <text x="38" y="64" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="18" font-weight="900" fill="#1E2B18">HAWA</text>
+              <text x="38" y="76" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="6" fill="#1E2B18">02 · YUZU</text>
+              <circle cx="38" cy="126" r="22" fill="#FFFFFF" fill-opacity="0.35"/>
+              <circle cx="38" cy="126" r="14" fill="#FEF08A" stroke="#3F6212" stroke-width="2"/>
+            </g>
+            <!-- Can 3: Pomegranate -->
+            <g transform="translate(278, 34)">
+              <rect x="0" y="8" width="76" height="176" rx="6" fill="#8E1F52"/>
+              <ellipse cx="38" cy="8" rx="38" ry="6" fill="#D1D5DB"/>
+              <text x="38" y="64" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="18" font-weight="900" fill="#FFFFFF">HAWA</text>
+              <text x="38" y="76" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="6" fill="#F9C9A9">03 · POMEGRANATE</text>
+              <circle cx="38" cy="126" r="22" fill="#F9C9A9" fill-opacity="0.25"/>
+              <circle cx="38" cy="126" r="14" fill="#BE123C" stroke="#FFFFFF" stroke-width="2"/>
+            </g>
+          </svg>
+        `,
+        plates: [
+          {
+            caption: 'Plate 01 — Full 3-Can Lineup (330ml Slim Aluminum Cans)',
+            render: () => `
+              <div class="w-full h-full bg-[#242529] p-6 sm:p-10 flex flex-wrap items-center justify-center gap-6">
+                <div class="w-28 h-56 rounded-t-xl bg-[#D6333F] text-white p-4 flex flex-col items-center justify-between border-t-4 border-slate-300 shadow-xl">
+                  <span class="font-mono text-[9px]">01</span>
+                  <div class="text-center"><div class="text-xl font-black">HAWA</div><div class="font-mono text-[8px]">HIBISCUS</div></div>
+                  <div class="w-12 h-12 rounded-full border-2 border-white/70 bg-white/20"></div>
+                </div>
+                <div class="w-28 h-56 rounded-t-xl bg-[#C5CE3B] text-[#1E2B18] p-4 flex flex-col items-center justify-between border-t-4 border-slate-300 shadow-xl">
+                  <span class="font-mono text-[9px]">02</span>
+                  <div class="text-center"><div class="text-xl font-black">HAWA</div><div class="font-mono text-[8px]">YUZU</div></div>
+                  <div class="w-12 h-12 rounded-full border-2 border-[#3F6212]/60 bg-white/30"></div>
+                </div>
+                <div class="w-28 h-56 rounded-t-xl bg-[#8E1F52] text-white p-4 flex flex-col items-center justify-between border-t-4 border-slate-300 shadow-xl">
+                  <span class="font-mono text-[9px]">03</span>
+                  <div class="text-center"><div class="text-xl font-black">HAWA</div><div class="font-mono text-[8px]">POMEGRANATE</div></div>
+                  <div class="w-12 h-12 rounded-full border-2 border-white/70 bg-white/20"></div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 02 — 4-Pack Kraft Carrier & Patterned Coaster',
+            render: () => `
+              <div class="w-full h-full bg-[#EFE5C3] p-6 sm:p-10 flex flex-wrap items-center justify-center gap-10">
+                <div class="w-56 bg-[#BFA27E] border-2 border-[#8E1F52] p-4 shadow-lg text-center">
+                  <div class="h-3 w-20 bg-[#EFE5C3] mx-auto mb-3 rounded-full"></div>
+                  <div class="text-2xl font-black text-[#8E1F52]">HAWA</div>
+                  <div class="font-mono text-[10px] text-[#221E52]">4 × 330ml PACK</div>
+                  <div class="grid grid-cols-3 h-6 mt-4">
+                    <div class="bg-[#D6333F]"></div><div class="bg-[#C5CE3B]"></div><div class="bg-[#8E1F52]"></div>
+                  </div>
+                </div>
+                <div class="w-36 h-36 rounded-full bg-[#D6333F] border-4 border-[#F9C9A9] shadow-lg flex items-center justify-center text-center text-white p-3">
+                  <div class="font-mono text-[9px] tracking-[0.14em]">HAWA // DRINK BOTANICALS</div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 03 — Flavor Architecture & Shelf-Impact Grid',
+            render: () => `
+              <div class="w-full h-full bg-paper p-6 sm:p-8 flex items-center">
+                <div class="w-full grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
+                  <div class="p-4 border-t-4 border-[#D6333F] bg-white hairline-all"><div class="font-mono text-[10px] text-[#D6333F] font-bold">SKU 01</div><div class="font-bold text-sm mt-1">Hibiscus &amp; Blood Orange</div><div class="text-slateNavy mt-2">Tart floral notes balanced with crisp citrus finish.</div></div>
+                  <div class="p-4 border-t-4 border-[#C5CE3B] bg-white hairline-all"><div class="font-mono text-[10px] text-[#6B7218] font-bold">SKU 02</div><div class="font-bold text-sm mt-1">Yuzu &amp; Green Cardamom</div><div class="text-slateNavy mt-2">Bright aromatic zest with warm Gulf spice.</div></div>
+                  <div class="p-4 border-t-4 border-[#8E1F52] bg-white hairline-all"><div class="font-mono text-[10px] text-[#8E1F52] font-bold">SKU 03</div><div class="font-bold text-sm mt-1">Pomegranate &amp; Rose</div><div class="text-slateNavy mt-2">Rich jewel-toned berry infused with rose water.</div></div>
+                </div>
+              </div>
+            `,
+          },
+        ],
+      },
+      {
+        id: '06',
+        title: 'UMBRA // APOTHECARY',
+        fullTitle: 'UMBRA // APOTHECARY',
+        category: 'Packaging',
+        year: '2026',
+        pages: '47–53',
+        subtitle: 'Modern fragrance, distilled in stone and shadow.',
+        discipline: 'Brand Identity, Apothecary Packaging, Material Strategy & Art Direction',
+        specs: '50ml Eau de Parfum Bottle, Rigid Slide-Out Box, Soy Candle & Accordion Guide',
+        tools: 'Adobe Illustrator, Photoshop, 3D Rendering & Material Sourcing',
+        description: 'Small-batch apothecary fragrance identity built on restraint and tactile material contrast—frosted amber glass, faceted matte-black stone caps, and a rigid terracotta-lined drawer box inspired by travertine, amber resin, smoked vetiver, and charred cedar.',
+        swatches: [
+          { name: 'Warm Gray', hex: '#57504B' },
+          { name: 'Light Stone', hex: '#DDD6CC' },
+          { name: 'Roast Brown', hex: '#4E261A' },
+          { name: 'Soft Cream', hex: '#E9DFCE' },
+        ],
+        thumbSvg: () => `
+          <svg viewBox="0 0 420 270" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="270" fill="#DDD6CC"/>
+            <!-- Basalt & Travertine plinths -->
+            <rect x="34" y="182" width="170" height="32" fill="#2E2C2B"/>
+            <rect x="58" y="160" width="136" height="24" fill="#E9DFCE"/>
+            <rect x="218" y="166" width="166" height="44" fill="#57504B"/>
+            <!-- Frosted Amber Bottle -->
+            <g transform="translate(86, 48)">
+              <rect x="24" y="0" width="32" height="26" rx="4" fill="#181716"/>
+              <rect x="8" y="26" width="64" height="86" rx="8" fill="#5A2A14"/>
+              <rect x="14" y="46" width="52" height="46" fill="#E9DFCE"/>
+              <text x="40" y="64" text-anchor="middle" font-family="Instrument Serif, serif" font-size="11" fill="#181716">UMBRA //</text>
+              <text x="40" y="76" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="6" fill="#57504B">NO. 04 CEDAR</text>
+            </g>
+            <!-- Matte Black Drawer Box -->
+            <g transform="translate(238, 96)">
+              <rect x="0" y="0" width="110" height="70" fill="#1E1C1A"/>
+              <rect x="88" y="8" width="40" height="54" fill="#A34028"/>
+              <text x="44" y="38" text-anchor="middle" font-family="Instrument Serif, serif" font-size="10" fill="#E9DFCE">UMBRA</text>
+            </g>
+          </svg>
+        `,
+        plates: [
+          {
+            caption: 'Plate 01 — Architectural Stone Plinth Hero: 50ml EDP & Soy Candle',
+            render: () => `
+              <div class="w-full h-full bg-[#DDD6CC] p-6 sm:p-10 flex flex-col items-center justify-center text-center">
+                <div class="font-mono text-[10px] tracking-[0.2em] text-[#57504B] mb-2">EAU DE PARFUM · 50ML · VOL. 78%</div>
+                <div class="font-serif text-4xl sm:text-5xl text-[#2E2C2B] tracking-wide">UMBRA // APOTHECARY</div>
+                <div class="font-mono text-xs text-[#4E261A] mt-2">NO. 04 / BLACK CEDAR &amp; SMOKED VETIVER</div>
+                <div class="mt-8 w-full max-w-md h-4 bg-[#2E2C2B]"></div>
+                <div class="w-3/4 max-w-sm h-6 bg-[#E9DFCE] border border-[#57504B]/20"></div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 02 — Rigid Matte-Black Drawer Box with Terracotta Liner',
+            render: () => `
+              <div class="w-full h-full bg-[#E9DFCE] p-6 sm:p-10 flex items-center justify-center">
+                <div class="flex flex-col sm:flex-row shadow-2xl">
+                  <div class="w-52 h-44 bg-[#1E1C1A] text-[#E9DFCE] p-6 flex flex-col justify-between">
+                    <div class="font-serif text-xl">UMBRA //</div>
+                    <div class="font-mono text-[9px] text-[#E9DFCE]/60">RIGID LINEN SLEEVE</div>
+                  </div>
+                  <div class="w-52 h-44 bg-[#A34028] text-[#E9DFCE] p-6 flex flex-col justify-between">
+                    <div class="font-mono text-[9px] uppercase">Terracotta Liner</div>
+                    <div class="bg-[#E9DFCE] text-[#1E1C1A] p-3 font-mono text-[9px]">INGREDIENT &amp; ORIGIN GUIDE</div>
+                  </div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 03 — Material & Tactile Specification Sheet',
+            render: () => `
+              <div class="w-full h-full bg-paper p-6 sm:p-8 flex items-center">
+                <div class="w-full grid grid-cols-2 gap-4 text-xs">
+                  <div class="p-4 bg-white hairline-all"><div class="font-mono text-[10px] text-[#4E261A] font-bold">VESSEL</div><div class="font-semibold mt-1">Frosted Amber Glass</div></div>
+                  <div class="p-4 bg-white hairline-all"><div class="font-mono text-[10px] text-[#4E261A] font-bold">CLOSURE</div><div class="font-semibold mt-1">Faceted Matte Basalt Cap</div></div>
+                  <div class="p-4 bg-white hairline-all"><div class="font-mono text-[10px] text-[#4E261A] font-bold">LABEL STOCK</div><div class="font-semibold mt-1">100% Cotton Uncoated</div></div>
+                  <div class="p-4 bg-white hairline-all"><div class="font-mono text-[10px] text-[#4E261A] font-bold">NOTES</div><div class="font-semibold mt-1">Cedar · Smoked Vetiver · Resin</div></div>
+                </div>
+              </div>
+            `,
+          },
+        ],
+      },
+      {
+        id: '07',
+        title: 'RISE TOGETHER',
+        fullTitle: 'RISE TOGETHER: Poster Campaign',
+        category: 'Campaign',
+        year: '2026',
+        pages: '55–61',
+        subtitle: 'The power of community.',
+        discipline: 'Public Awareness Campaign, Art Direction, Poster Design & Outdoor Media',
+        specs: 'Large-Format Transit Posters, Bus Shelter Ads, Mall Displays & Digital Assets',
+        tools: 'Adobe Photoshop, Adobe InDesign, Photography Art Direction',
+        description: 'Public awareness outdoor campaign shining a light on the quiet economic pressure carried by everyday working families—pairing grounded parchment palettes and restrained, urgent headlines with unifying community visuals across bus shelters and malls.',
+        swatches: [
+          { name: 'Peach Cream', hex: '#F7E7CE' },
+          { name: 'Soft Vanilla', hex: '#F8ECD6' },
+          { name: 'Light Parchment', hex: '#F1ECE0' },
+          { name: 'Pale Ivory', hex: '#F3EFE0' },
+        ],
+        thumbSvg: () => `
+          <svg viewBox="0 0 420 270" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="270" fill="#5D92B1"/>
+            <rect x="0" y="160" width="420" height="110" fill="#2A6587"/>
+            <!-- Bus shelter frame -->
+            <rect x="136" y="16" width="148" height="238" fill="#1E1E24"/>
+            <rect x="148" y="28" width="124" height="214" fill="#F7E7CE"/>
+            <text x="210" y="54" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="900" fill="#1E1E24">BEHIND EVERY</text>
+            <text x="210" y="68" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="900" fill="#1E1E24">STRONG FAMILY IS</text>
+            <text x="210" y="82" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="10" font-weight="900" fill="#C84B31">UNSEEN PRESSURE</text>
+            <!-- Bills silhouette -->
+            <rect x="166" y="98" width="38" height="54" fill="#E8DCC5" stroke="#1E1E24" stroke-opacity="0.2"/>
+            <rect x="214" y="106" width="38" height="50" fill="#E8DCC5" stroke="#1E1E24" stroke-opacity="0.2"/>
+            <text x="185" y="114" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="6" fill="#555">RENT</text>
+            <text x="233" y="122" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="5" fill="#C84B31">OVERDUE</text>
+            <!-- Lower anchor -->
+            <rect x="148" y="206" width="124" height="36" fill="#FFFFFF"/>
+            <text x="210" y="224" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="7" font-weight="800" fill="#1E1E24">RISE TOGETHER :</text>
+            <text x="210" y="234" text-anchor="middle" font-family="Montserrat, sans-serif" font-size="6.5" font-weight="600" fill="#4A486B">POWER OF COMMUNITY</text>
+          </svg>
+        `,
+        plates: [
+          {
+            caption: 'Plate 01 — Coastal Bus Shelter Transit Placement',
+            render: () => `
+              <div class="w-full h-full bg-gradient-to-b from-[#6FA3BF] to-[#285E7D] p-6 sm:p-10 flex items-center justify-center">
+                <div class="bg-[#1A1A20] p-3 shadow-2xl w-60">
+                  <div class="bg-[#F7E7CE] p-5 text-center space-y-4">
+                    <div class="text-sm font-black leading-tight text-[#1E1E24]">BEHIND EVERY STRONG FAMILY IS <span class="text-[#C84B31]">UNSEEN PRESSURE</span></div>
+                    <div class="flex justify-center gap-2 font-mono text-[8px]">
+                      <span class="px-2 py-3 bg-[#E9DEC8] border border-black/15">RENT</span>
+                      <span class="px-2 py-3 bg-[#E9DEC8] border border-black/15 text-[#C84B31]">OVERDUE</span>
+                    </div>
+                    <div class="bg-white p-2.5 text-[9px] font-bold text-[#1E1E24]">RISE TOGETHER: THE POWER OF COMMUNITY</div>
+                  </div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 02 — Indoor Mall Triptych Display',
+            render: () => `
+              <div class="w-full h-full bg-[#3A3531] p-6 sm:p-10 flex items-center justify-center">
+                <div class="bg-[#F8ECD6] p-6 max-w-md w-full shadow-2xl border-4 border-[#1A1A20] text-center">
+                  <div class="text-base font-black text-[#1E1E24] mb-4">MANY FAMILIES ARE CARRYING THE SAME WEIGHT</div>
+                  <div class="grid grid-cols-3 gap-2 h-28 mb-4">
+                    <div class="bg-[#C9B396] flex items-end justify-center p-2 font-mono text-[8px] text-white">PANEL 01</div>
+                    <div class="bg-[#A88D6D] flex items-end justify-center p-2 font-mono text-[8px] text-white">PANEL 02</div>
+                    <div class="bg-[#8A6F50] flex items-end justify-center p-2 font-mono text-[8px] text-white">PANEL 03</div>
+                  </div>
+                  <div class="font-mono text-[10px] font-semibold text-[#1E1E24]">RISE TOGETHER : THE POWER OF COMMUNITY</div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 03 — Companion Community Support Poster Series',
+            render: () => `
+              <div class="w-full h-full bg-paper p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+                <div class="bg-[#F1ECE0] p-6 hairline-all text-center">
+                  <div class="text-sm font-black text-navy mb-2">SUPPORT CHANGES LIVES</div>
+                  <p class="text-xs text-slateNavy">When support exists, families breathe again. Support is not pity — it is a chance at life.</p>
+                </div>
+                <div class="bg-[#F3EFE0] p-6 hairline-all text-center">
+                  <div class="text-sm font-black text-navy mb-2">WE RISE TOGETHER</div>
+                  <p class="text-xs text-slateNavy">Community support begins with awareness. Today’s support builds tomorrow’s resilience.</p>
+                </div>
+              </div>
+            `,
+          },
+        ],
+      },
+      {
+        id: '08',
+        title: 'BAHRAIN DESIGN WEEK',
+        fullTitle: 'BAHRAIN DESIGN WEEK: Brand Guidelines',
+        category: 'Branding',
+        year: '2025',
+        pages: '63–69',
+        subtitle: 'Rooted in heritage, inspired by innovation.',
+        discipline: 'Brand Identity, Editorial Design, Graphic Standards & Visual Strategy',
+        specs: '61-Page Comprehensive Brand Manual, Landscape A4 Publication',
+        tools: 'Adobe Illustrator, Adobe InDesign, Vector Asset Design',
+        description: 'Comprehensive 61-page brand manual celebrating Bahrain’s cultural heritage and contemporary design innovation, anchored by a stylized dhow maritime emblem, sweeping brush-stroke motifs, sun-drenched coastal/desert hues, and bilingual Montserrat + Cairo typography standards.',
+        swatches: [
+          { name: 'Dhow Orange', hex: '#E98024' },
+          { name: 'Gulf Sky Blue', hex: '#7FC4EC' },
+          { name: 'Golden Yellow', hex: '#F9BD14' },
+          { name: 'Desert Tan', hex: '#C49466' },
+        ],
+        thumbSvg: () => `
+          <svg viewBox="0 0 420 270" class="w-full h-full object-cover" xmlns="http://www.w3.org/2000/svg">
+            <rect width="420" height="270" fill="#18234C"/>
+            <!-- Sweeping Orange Brush Stroke -->
+            <path d="M190 220 C235 120 330 220 305 110 C285 35 375 30 420 10" fill="none" stroke="#E98024" stroke-width="18" stroke-linecap="round"/>
+            <!-- Sparks -->
+            <g stroke="#E98024" stroke-width="3" stroke-linecap="round">
+              <line x1="172" y1="226" x2="152" y2="218"/>
+              <line x1="178" y1="212" x2="164" y2="196"/>
+              <line x1="194" y1="208" x2="192" y2="188"/>
+            </g>
+            <!-- Stylized Dhow Logo -->
+            <g transform="translate(46, 46)">
+              <path d="M0 36 Q24 52 52 34 L46 46 H8 Z" fill="#E98024"/>
+              <path d="M12 34 L28 4 L40 34 Z" fill="#FFFFFF"/>
+              <path d="M-4 46 Q24 56 56 46" fill="none" stroke="#7FC4EC" stroke-width="3"/>
+            </g>
+            <!-- Title -->
+            <text x="48" y="156" font-family="Montserrat, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">Brand</text>
+            <text x="48" y="186" font-family="Montserrat, sans-serif" font-size="28" font-weight="800" fill="#FFFFFF">Guidelines</text>
+            <text x="48" y="210" font-family="IBM Plex Mono, monospace" font-size="11" fill="#7FC4EC">MAY 2025</text>
+          </svg>
+        `,
+        plates: [
+          {
+            caption: 'Plate 01 — Landscape Hardcover Brand Manual Cover',
+            render: () => `
+              <div class="w-full h-full bg-[#18234C] p-8 sm:p-12 flex flex-col justify-between relative overflow-hidden">
+                <div class="flex items-center gap-3 text-white">
+                  <span class="w-4 h-4 bg-[#E98024] inline-block"></span>
+                  <span class="font-mono text-[10px] tracking-[0.18em] text-[#7FC4EC]">BAHRAIN DESIGN WEEK · 2025</span>
+                </div>
+                <div class="my-6">
+                  <div class="text-4xl sm:text-6xl font-black text-white leading-none">Brand<br/>Guidelines</div>
+                  <div class="font-mono text-xs text-[#F9BD14] mt-3">MAY 2025 · 61-PAGE MANUAL</div>
+                </div>
+                <div class="h-3 w-full bg-gradient-to-r from-[#E98024] via-[#F9BD14] to-[#7FC4EC]"></div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 02 — Section 3.01 Primary Palette & 4.01 Montserrat Typeface Spread',
+            render: () => `
+              <div class="w-full h-full bg-white p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
+                <div>
+                  <div class="font-mono text-[10px] text-[#18234C]/60 mb-2">3.01 PRIMARY PALETTE</div>
+                  <div class="grid grid-cols-2 gap-2 font-mono text-[10px] font-bold">
+                    <div class="bg-[#E98024] text-white p-4">#E98024<br/><span class="font-normal text-[8px]">DHOW ORANGE</span></div>
+                    <div class="bg-[#7FC4EC] text-[#18234C] p-4">#7FC4EC<br/><span class="font-normal text-[8px]">SKY BLUE</span></div>
+                    <div class="bg-[#F9BD14] text-[#18234C] p-4">#F9BD14<br/><span class="font-normal text-[8px]">GOLDEN</span></div>
+                    <div class="bg-[#C49466] text-white p-4">#C49466<br/><span class="font-normal text-[8px]">DESERT TAN</span></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="font-mono text-[10px] text-[#18234C]/60 mb-2">4.01 THE TYPEFACE — MONTSERRAT</div>
+                  <div class="space-y-1 text-[#18234C]">
+                    <div class="font-light text-lg">Thin — Bahrain Design Week</div>
+                    <div class="font-normal text-lg">Regular — Bahrain Design Week</div>
+                    <div class="font-bold text-lg">Bold — Bahrain Design Week</div>
+                    <div class="font-black text-lg">Black — Bahrain Design Week</div>
+                  </div>
+                </div>
+              </div>
+            `,
+          },
+          {
+            caption: 'Plate 03 — Section 5.01 Tagline & 6.01 Tone of Voice Spread',
+            render: () => `
+              <div class="w-full h-full grid grid-cols-1 sm:grid-cols-2">
+                <div class="bg-gradient-to-b from-white to-[#F4A2B8] p-6 sm:p-8 flex flex-col justify-center">
+                  <div class="font-mono text-[10px] text-[#18234C]/60 mb-2">5.01 TAGLINE</div>
+                  <div class="font-serif italic text-3xl text-[#18234C]">“Rooted in Heritage, Inspired by Innovation.”</div>
+                </div>
+                <div class="bg-[#F7F3EB] p-6 sm:p-8 flex flex-col justify-center">
+                  <div class="font-mono text-[10px] text-[#18234C]/60 mb-2">6.01 TONE OF VOICE</div>
+                  <ul class="space-y-2 text-sm font-bold text-[#18234C]">
+                    <li>• Warm and Welcoming</li>
+                    <li>• Respectful and Authentic</li>
+                    <li>• Innovative and Optimistic</li>
+                  </ul>
+                </div>
+              </div>
+            `,
+          },
+        ],
+      },
+    ];
+
+    // =========================================================
+    // STATE
+    // =========================================================
+    let currentFilter = 'All';
+    let viewMode = 'grid';
+    let activeProjectIdx = 0;
+    let activePlateIdx = 0;
+    let uploadMode = false;
+    const uploadedImages = {}; // key: `${projectId}-thumb` or `${projectId}-plate-${idx}`
+
+    // =========================================================
+    // RENDERING: GRID & TABLE
+    // =========================================================
+    function getFilteredProjects() {
+      return currentFilter === 'All'
+        ? projects
+        : projects.filter(p => p.category === currentFilter);
+    }
+
+    function renderProjects() {
+      const list = getFilteredProjects();
+      const grid = document.getElementById('projectsGrid');
+      const tbody = document.getElementById('projectsTableBody');
+
+      // Render Grid Cards
+      grid.innerHTML = list.map((p) => {
+        const realIdx = projects.findIndex(x => x.id === p.id);
+        const key = `${p.id}-thumb`;
+        const customImg = uploadedImages[key];
+        return `
+          <article class="group bg-paper hairline-all hover:border-terracotta transition-colors flex flex-col cursor-pointer"
+            onclick="openProject(${realIdx})">
+            <!-- Thumbnail Slot -->
+            <div class="relative aspect-[420/270] w-full overflow-hidden hairline-b bg-cream">
+              ${customImg
+                ? `<img src="${customImg}" alt="${p.fullTitle}" class="w-full h-full object-cover" />`
+                : p.thumbSvg()
+              }
+              <!-- Upload Swap Overlay -->
+              <div class="upload-overlay absolute inset-0 bg-navy/70 backdrop-blur-[2px] flex-col items-center justify-center p-4 text-center text-cream border-2 border-dashed border-terracotta m-2"
+                onclick="event.stopPropagation(); triggerUpload('${key}')"
+                ondragover="event.preventDefault()"
+                ondrop="handleDrop(event, '${key}')">
+                <div class="font-mono text-[10px] tracking-[0.12em] uppercase font-semibold mb-1">Drop or Click to Replace</div>
+                <div class="font-mono text-[9px] text-cream/75">${p.id} · PDF Pages ${p.pages}</div>
+                ${customImg ? `<button type="button" onclick="event.stopPropagation(); resetUpload('${key}')" class="mt-2 px-2 py-0.5 bg-terracotta text-[9px] font-mono">Reset</button>` : ''}
+              </div>
+            </div>
+            <!-- Card Footer -->
+            <div class="p-5 flex-1 flex flex-col justify-between gap-4">
+              <div>
+                <div class="flex items-center justify-between font-mono text-[10px] tracking-[0.12em] mb-2">
+                  <span class="text-terracotta font-bold">${p.id}</span>
+                  <span class="text-slateNavy">PP. ${p.pages}</span>
+                </div>
+                <h3 class="text-base font-extrabold uppercase tracking-[0.02em] text-navy group-hover:text-terracotta transition-colors">
+                  ${p.title}
+                </h3>
+                <p class="font-serif italic text-lg text-slateNavy leading-snug mt-1">${p.subtitle}</p>
+              </div>
+              <div class="pt-3 hairline-t flex items-center justify-between font-mono text-[10px] text-slateNavy">
+                <span class="uppercase">${p.category}</span>
+                <span class="text-navy font-semibold group-hover:text-terracotta">Case Study ↗</span>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      // Render Contents Table Rows
+      tbody.innerHTML = list.map((p) => {
+        const realIdx = projects.findIndex(x => x.id === p.id);
+        return `
+          <tr class="hairline-b hover:bg-cream/60 transition-colors cursor-pointer group" onclick="openProject(${realIdx})">
+            <td class="py-4 px-5 font-mono text-sm font-bold text-terracotta">${p.id}</td>
+            <td class="py-4 px-5 font-extrabold uppercase text-sm text-navy group-hover:text-terracotta transition-colors">${p.fullTitle}</td>
+            <td class="py-4 px-5 text-xs text-slateNavy font-medium">${p.discipline}</td>
+            <td class="py-4 px-5 text-right font-mono text-xs text-navy">PP. ${p.pages}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function setFilter(cat) {
+      currentFilter = cat;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const isActive = btn.dataset.filter === cat;
+        btn.className = isActive
+          ? 'filter-btn px-3.5 py-1.5 text-[11px] font-mono font-semibold uppercase tracking-[0.08em] hairline-all bg-navy text-cream'
+          : 'filter-btn px-3.5 py-1.5 text-[11px] font-mono font-medium uppercase tracking-[0.08em] hairline-all bg-paper text-navy hover:border-navy';
+      });
+      renderProjects();
+    }
+
+    function setViewMode(mode) {
+      viewMode = mode;
+      const grid = document.getElementById('projectsGrid');
+      const table = document.getElementById('projectsTableWrap');
+      const gBtn = document.getElementById('viewGridBtn');
+      const tBtn = document.getElementById('viewTableBtn');
+      if (mode === 'grid') {
+        grid.classList.remove('hidden');
+        table.classList.add('hidden');
+        gBtn.className = 'px-4 py-2 text-[11px] font-mono font-semibold uppercase tracking-[0.1em] bg-navy text-cream transition-colors';
+        tBtn.className = 'px-4 py-2 text-[11px] font-mono font-semibold uppercase tracking-[0.1em] text-navy hover:bg-cream transition-colors';
+      } else {
+        grid.classList.add('hidden');
+        table.classList.remove('hidden');
+        tBtn.className = 'px-4 py-2 text-[11px] font-mono font-semibold uppercase tracking-[0.1em] bg-navy text-cream transition-colors';
+        gBtn.className = 'px-4 py-2 text-[11px] font-mono font-semibold uppercase tracking-[0.1em] text-navy hover:bg-cream transition-colors';
+      }
+    }
+
+    // =========================================================
+    // CASE STUDY MODAL & CAROUSEL
+    // =========================================================
+    function openProject(idx) {
+      activeProjectIdx = idx;
+      activePlateIdx = 0;
+      populateProjectModal();
+      openModal('projectModal');
+    }
+
+    function populateProjectModal() {
+      const p = projects[activeProjectIdx];
+      document.getElementById('modalNum').textContent = p.id;
+      document.getElementById('modalTitle').textContent = p.fullTitle;
+      document.getElementById('modalPages').textContent = `PP. ${p.pages}`;
+      document.getElementById('modalCategory').textContent = p.category;
+      document.getElementById('modalSubtitle').textContent = p.subtitle;
+      document.getElementById('modalDesc').textContent = p.description;
+      document.getElementById('modalDiscipline').textContent = p.discipline;
+      document.getElementById('modalSpecs').textContent = p.specs;
+      document.getElementById('modalTools').textContent = p.tools;
+      document.getElementById('modalYear').textContent = p.year;
+
+      document.getElementById('modalSwatches').innerHTML = p.swatches.map(s => `
+        <button type="button" onclick="copyText('${s.hex}', 'Copied ${s.hex} (${s.name})')"
+          class="flex items-center gap-2 p-2 bg-paper hairline-all hover:border-navy transition-colors text-left">
+          <span class="w-6 h-6 shrink-0 border border-black/15" style="background:${s.hex}"></span>
+          <span class="font-mono text-[10px] leading-tight">
+            <strong class="block text-navy">${s.hex}</strong>
+            <span class="text-slateNavy">${s.name}</span>
+          </span>
+        </button>
+      `).join('');
+
+      renderActivePlate();
+    }
+
+    function renderActivePlate() {
+      const p = projects[activeProjectIdx];
+      const plate = p.plates[activePlateIdx];
+      const key = `${p.id}-plate-${activePlateIdx}`;
+      const customImg = uploadedImages[key];
+      const stage = document.getElementById('modalPlateStage');
+
+      stage.innerHTML = `
+        <div class="w-full h-full min-h-[300px] sm:min-h-[420px] flex items-center justify-center">
+          ${customImg
+            ? `<img src="${customImg}" alt="${plate.caption}" class="w-full h-full max-h-[440px] object-contain bg-paper" />`
+            : plate.render()
+          }
+        </div>
+        <div class="upload-overlay absolute inset-0 bg-navy/70 flex-col items-center justify-center p-4 text-center text-cream border-2 border-dashed border-terracotta m-3 cursor-pointer"
+          onclick="triggerUpload('${key}')"
+          ondragover="event.preventDefault()"
+          ondrop="handleDrop(event, '${key}')">
+          <div class="font-mono text-xs font-semibold uppercase mb-1">Swap Plate ${activePlateIdx + 1} Visual</div>
+          <div class="font-mono text-[10px] text-cream/80">Click or drop PNG/JPG exported from PDF</div>
+          ${customImg ? `<button type="button" onclick="event.stopPropagation(); resetUpload('${key}')" class="mt-2 px-3 py-1 bg-terracotta text-[10px] font-mono">Reset Plate</button>` : ''}
+        </div>
+      `;
+
+      document.getElementById('modalPlateCaption').textContent = plate.caption;
+      document.getElementById('modalPlateDots').innerHTML = p.plates.map((_, i) => `
+        <button type="button" onclick="activePlateIdx=${i}; renderActivePlate();"
+          class="w-2.5 h-2.5 rounded-full transition-colors ${i === activePlateIdx ? 'bg-terracotta' : 'bg-navy/25 hover:bg-navy/50'}"
+          aria-label="Plate ${i + 1}"></button>
+      `).join('');
+    }
+
+    function changePlate(delta) {
+      const len = projects[activeProjectIdx].plates.length;
+      activePlateIdx = (activePlateIdx + delta + len) % len;
+      renderActivePlate();
+    }
+
+    function navigateProject(delta) {
+      activeProjectIdx = (activeProjectIdx + delta + projects.length) % projects.length;
+      activePlateIdx = 0;
+      populateProjectModal();
+    }
+
+    // =========================================================
+    // UPLOAD PDF VISUALS (Live Data URL Swap Mode)
+    // =========================================================
+    function toggleUploadMode() {
+      uploadMode = !uploadMode;
+      document.body.classList.toggle('upload-mode-active', uploadMode);
+      document.getElementById('uploadModeBanner').classList.toggle('hidden', !uploadMode);
+      document.getElementById('uploadDot').className = uploadMode
+        ? 'w-2 h-2 rounded-full bg-terracotta'
+        : 'w-2 h-2 rounded-full bg-slateNavy/40';
+      if (uploadMode) showToast('Upload mode ON — click any project or plate to swap visuals');
+    }
+
+    function triggerUpload(key) {
+      const input = document.createElement('input');
+      input.type = 'file';
+      input.accept = 'image/png,image/jpeg,image/webp';
+      input.onchange = e => {
+        const file = e.target.files[0];
+        if (file) readAndStoreImage(file, key);
+      };
+      input.click();
+    }
+
+    function handleDrop(e, key) {
+      e.preventDefault();
+      const file = e.dataTransfer.files[0];
+      if (file && file.type.startsWith('image/')) {
+        readAndStoreImage(file, key);
+      }
+    }
+
+    function readAndStoreImage(file, key) {
+      const reader = new FileReader();
+      reader.onload = ev => {
+        uploadedImages[key] = ev.target.result;
+        renderProjects();
+        if (!document.getElementById('projectModal').classList.contains('hidden')) {
+          renderActivePlate();
+        }
+        showToast('Visual swapped into live preview');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetUpload(key) {
+      delete uploadedImages[key];
+      renderProjects();
+      if (!document.getElementById('projectModal').classList.contains('hidden')) {
+        renderActivePlate();
+      }
+      showToast('Slot reset to vector reproduction');
+    }
+
+    function resetAllUploads() {
+      Object.keys(uploadedImages).forEach(k => delete uploadedImages[k]);
+      renderProjects();
+      if (!document.getElementById('projectModal').classList.contains('hidden')) {
+        renderActivePlate();
+      }
+      showToast('All slots reset');
+    }
+
+    // =========================================================
+    // MODALS, CLIPBOARD & KEYBOARD
+    // =========================================================
+    function openModal(id) {
+      const el = document.getElementById(id);
+      el.classList.remove('hidden');
+      el.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      el.classList.add('hidden');
+      el.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // Close modals on backdrop click
+    ['projectModal', 'cvModal', 'protoModal'].forEach(id => {
+      document.getElementById(id).addEventListener('click', e => {
+        if (e.target.id === id) closeModal(id);
+      });
+    });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        ['projectModal', 'cvModal', 'protoModal'].forEach(closeModal);
+      } else if (!document.getElementById('projectModal').classList.contains('hidden')) {
+        if (e.key === 'ArrowRight') changePlate(1);
+        if (e.key === 'ArrowLeft') changePlate(-1);
+      }
+    });
+
+    // Clipboard copy using execCommand for iframe compatibility
+    function copyText(text, msg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(msg || `Copied ${text}`);
+      } catch (err) {
+        showToast(text);
+      }
+      document.body.removeChild(ta);
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.add('hidden'), 2400);
+    }
+
+    // Initialize
+    renderProjects();
+  </script>
+</body>
+</html>
